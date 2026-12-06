@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jewellery Background Changer | Jeweller Studio</title>
-<meta name="description" content="Upload a jewellery photo and change the background to velvet, marble, Diwali, wedding and more. Free, and your photo stays on your device."><meta name="robots" content="noindex,nofollow">
-<link rel="canonical" href="https://jewellerstudio.com/labs/jewellery-background-changer/">
+<title>Jewellery Background Changer (Beta) | Jeweller Studio</title>
+<meta name="description" content="Beta test tool: change the background of a jewellery photo to velvet, marble, Diwali, wedding and more. Works best on plain white backgrounds.">
+<link rel="canonical" href="https://jewellerstudio.com/tools/jewellery-background-changer/">
 <meta name="theme-color" content="#4A1224">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Jeweller Studio"><meta property="og:url" content="https://jewellerstudio.com/labs/jewellery-background-changer/">
-<meta property="og:title" content="Jewellery Background Changer | Jeweller Studio"><meta property="og:description" content="Upload a jewellery photo and change the background to velvet, marble, Diwali, wedding and more. Free, and your photo stays on your device.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Jeweller Studio"><meta property="og:url" content="https://jewellerstudio.com/tools/jewellery-background-changer/">
+<meta property="og:title" content="Jewellery Background Changer (Beta) | Jeweller Studio"><meta property="og:description" content="Beta test tool: change the background of a jewellery photo to velvet, marble, Diwali, wedding and more. Works best on plain white backgrounds.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/style.css?v=61">
 
 <noscript><style>.burger,.cat-t,.nav-chev,.nav-btn,.mega,.dd{display:none!important}header#hdr{position:static!important}nav#nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:6px 18px;padding:0!important;margin:0!important;background:none;overflow:visible;width:100%;order:3}.bar{flex-wrap:wrap}header#hdr .bar{height:auto!important;padding-top:8px;padding-bottom:8px}.nav-item{border:0!important;padding:0!important}</style></noscript>
-</head>
+<style>.bgt-beta{background:#FFF6DF;border:1px solid #D9B45A;border-radius:14px;padding:16px 20px;margin:0 0 22px;color:#3b2a10}.bgt-beta b{display:block;font-size:1.02rem;margin-bottom:4px}.bgt-beta p{margin:.35em 0 0;line-height:1.5}.bgt-tag{display:inline-block;background:#8A5A00;color:#fff;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:99px;margin-bottom:10px}</style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header id="hdr">
@@ -46,11 +46,12 @@
 <main id="main">
 <section class="phero"><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Free Tools</a></li><li aria-current="page">Background Changer</li></ol></nav>
-<div class="hgrid"><div><h1>Change the background of your jewellery photo</h1><p class="lead">Upload a photo, choose a concept, and download a ready-to-post image. It runs on your device, so your photo is never uploaded.</p></div></div>
+<div class="hgrid"><div><span class="bgt-tag">Beta · Testing mode</span><h1>Change the background of your jewellery photo</h1><p class="lead">Upload a photo, choose a concept, and download a ready-to-post image. It runs on your device, so your photo is never uploaded.</p></div></div>
 </div></section>
 <section class="block"><div class="wrap">
 <div class="bgt">
-<div class="bgt-drop" id="drop"><div><p class="bgt-big">Drop your jewellery photo here</p><p class="bgt-sub">JPG, PNG or WebP. Works best when the jewellery is clear and the background is simple.</p><label class="btn bgt-pick" for="file">Choose a photo</label><input id="file" type="file" accept="image/*" class="sr-only"></div></div>
+<div class="bgt-beta" role="note"><b>This tool is in testing mode</b><p>It is still being built, so it is not perfect yet and the cut-out can be wrong. <strong>Right now it only works properly on photos with a plain, clean white background.</strong> Photos with props, paper, ribbon or flowers behind the jewellery may not cut correctly.</p><p>Tried it and found a problem? <a href="https://wa.me/919029872736?text=Hi%20Jeweller%20Studio%2C%20I%20tried%20the%20background%20changer%20and%20" target="_blank" rel="noopener">Tell us on WhatsApp</a>. It helps us improve it.</p></div>
+<div class="bgt-drop" id="drop"><div><p class="bgt-big">Drop your jewellery photo here</p><p class="bgt-sub">JPG, PNG or WebP. Testing mode: works only on plain white background photos.</p><label class="btn bgt-pick" for="file">Choose a photo</label><input id="file" type="file" accept="image/*" class="sr-only"></div></div>
 <div class="bgt-status" id="statusbox" hidden><p id="status" role="status" aria-live="polite">Reading your photo...</p><div class="bgt-bar" id="bar" hidden><i></i></div></div>
 <div class="bgt-ed" id="editor" hidden>
 <div class="bgt-stage"><canvas id="stage" width="1080" height="1080" aria-label="Your jewellery on the new background"></canvas><p class="bgt-hint">Drag the jewellery to move it. Switch to Erase or Restore to fix the edges.</p></div>
@@ -84,5 +85,5 @@
 </footer>
 <script src="/assets/site.js?v=6" defer></script>
 
-<script src="/labs/jewellery-background-changer/ort/ort.wasm.min.js"></script><script src="/labs/jewellery-background-changer/bgtool.js?v=4" defer></script></body>
+<script src="/tools/jewellery-background-changer/ort/ort.wasm.min.js"></script><script src="/tools/jewellery-background-changer/bgtool.js?v=5" defer></script></body>
 </html>

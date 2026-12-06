@@ -1,7 +1,7 @@
 /* Jewellery Background Changer - runs fully in the browser. Cut-out: ISNet (Apache-2.0) via onnxruntime-web (MIT). */
 (function(){
 "use strict";
-var BASE="/labs/jewellery-background-changer/";
+var BASE="/tools/jewellery-background-changer/";
 var MODEL=BASE+"isnet-q8.onnx", MODEL_MB=44, CACHE="jsbg-model-v1";
 var $=function(id){return document.getElementById(id)};
 var MAXSRC=1800, WA="919029872736";
