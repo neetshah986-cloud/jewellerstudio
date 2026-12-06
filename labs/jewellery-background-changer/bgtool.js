@@ -39,9 +39,9 @@ var BG={
    b=.55+fold*.45,g=(n(px*.9,py*.9)-.5)*10,k=Math.pow(l,1.2)*.9+.18;
    return[Math.max(0,Math.min(255,(86+60*k)*b+g)),Math.max(0,Math.min(255,(12+14*k)*b+g*.5)),Math.max(0,Math.min(255,(34+22*k)*b+g*.5))]})},
  marble:function(W,H){var n=mkNoise(23),m=mkNoise(5);return pixBG(W,H,function(u,v,px,py){
-   var t=n.fbm(u*2.2,v*2.2,5),a=Math.abs(Math.sin((u*1.7+v*1.1+t*2.6)*Math.PI)),vein=Math.pow(1-a,13)*36,
-   t2=m.fbm(u*5+3,v*5,5),a2=Math.abs(Math.sin((v*2.4-u*.8+t2*3.2)*Math.PI)),vein2=Math.pow(1-a2,20)*22,
-   cloud=n.fbm(u*1.3+9,v*1.3,4)*30,g=(m(px*.8,py*.8)-.5)*4,d=vein+vein2+cloud*.55;
+   var t=n.fbm(u*2.2,v*2.2,5),a=Math.abs(Math.sin((u*1.7+v*1.1+t*2.6)*Math.PI)),vein=Math.pow(1-a,7)*15,
+   t2=m.fbm(u*5+3,v*5,5),a2=Math.abs(Math.sin((v*2.4-u*.8+t2*3.2)*Math.PI)),vein2=Math.pow(1-a2,9)*7,
+   cloud=n.fbm(u*1.3+9,v*1.3,4)*30,g=(m(px*.8,py*.8)-.5)*4,d=vein+vein2+cloud*.9;
    return[248-d+g,247-d+g,245-d*.9+g]})},
  diwali:function(W,H){var c=cv(W,H),x=c.getContext("2d"),r=rng(31),g=x.createLinearGradient(0,0,0,H);
    g.addColorStop(0,"#1c0504");g.addColorStop(.55,"#4a1306");g.addColorStop(1,"#7a2a08");x.fillStyle=g;x.fillRect(0,0,W,H);
@@ -111,17 +111,47 @@ function fetchModel(){
     function pump(){return rd.read().then(function(o){if(o.done)return;parts.push(o.value);got+=o.value.length;setStatus("Downloading the cut-out model ("+MODEL_MB+" MB, only the first time)... "+Math.min(99,Math.round(got/total*100))+"%",Math.min(.99,got/total));return pump()})}
     return pump().then(function(){var blob=new Blob(parts);if(c){try{c.put(MODEL,new Response(blob))}catch(e){}}return blob.arrayBuffer()})})})})}
 
-function runModel(img){
- var N=1024,c=cv(N,N),x=c.getContext("2d");x.drawImage(img,0,0,N,N);var d=x.getImageData(0,0,N,N).data,n=N*N,f=new Float32Array(3*n),mx=1,i;
+function runModel(img,rx,ry,rw,rh,flip){
+ var N=1024,c=cv(N,N),x=c.getContext("2d");x.imageSmoothingQuality="high";
+ if(flip){x.translate(N,0);x.scale(-1,1)}
+ x.drawImage(img,rx,ry,rw,rh,0,0,N,N);var d=x.getImageData(0,0,N,N).data,n=N*N,f=new Float32Array(3*n),mx=1,i;
  for(i=0;i<n*4;i+=4){if(d[i]>mx)mx=d[i];if(d[i+1]>mx)mx=d[i+1];if(d[i+2]>mx)mx=d[i+2]}
  for(i=0;i<n;i++){f[i]=d[i*4]/mx-.5;f[n+i]=d[i*4+1]/mx-.5;f[2*n+i]=d[i*4+2]/mx-.5}
  var s=S.session,feeds={};feeds[s.inputNames[0]]=new ort.Tensor("float32",f,[1,3,N,N]);
  return s.run(feeds).then(function(o){var out=o[s.outputNames[0]].data,mn=1e9,mxv=-1e9,k;
   for(k=0;k<n;k++){var v=out[k];if(v<mn)mn=v;if(v>mxv)mxv=v}
-  var m=new Float32Array(n),r=mxv-mn||1;for(k=0;k<n;k++)m[k]=(out[k]-mn)/r;return m})}
+  var m=new Float32Array(n),r=mxv-mn||1;for(k=0;k<n;k++)m[k]=(out[k]-mn)/r;
+  if(flip){for(var yy=0;yy<N;yy++){var row=yy*N;for(var xx=0;xx<N>>1;xx++){var t=m[row+xx];m[row+xx]=m[row+N-1-xx];m[row+N-1-xx]=t}}}
+  return m})}
+
+/* find the jewellery box in a first-pass mask (ignores a few stray pixels) */
+function maskBox(m,N,thr){
+ var cx=new Float32Array(N),cy=new Float32Array(N),tot=0,i,x,y;
+ for(i=0;i<N*N;i++){if(m[i]>thr){cx[i%N]++;cy[(i/N)|0]++;tot++}}
+ if(!tot)return null;var lo=tot*.004,hi=tot*.996,a=0,x0=0,x1=N-1,y0=0,y1=N-1;
+ for(x=0;x<N;x++){a+=cx[x];if(a>=lo){x0=x;break}}a=0;for(x=0;x<N;x++){a+=cx[x];if(a>=hi){x1=x;break}}
+ a=0;for(y=0;y<N;y++){a+=cy[y];if(a>=lo){y0=y;break}}a=0;for(y=0;y<N;y++){a+=cy[y];if(a>=hi){y1=y;break}}
+ return{x0:x0/N,x1:(x1+1)/N,y0:y0/N,y1:(y1+1)/N}}
+
+/* pass 1 finds the jewellery, pass 2 re-reads just that area at full detail (normal + mirrored, averaged) */
+function segment(src){
+ var W=src.width,H=src.height,res={rect:{x:0,y:0,w:W,h:H}};
+ setStatus("Step 1 of 3: finding the jewellery...",null);
+ return new Promise(function(r){setTimeout(r,60)}).then(function(){return runModel(src,0,0,W,H,false)}).then(function(p1){
+  var b=maskBox(p1,1024,.25);
+  if(!b||(b.x1-b.x0)*(b.y1-b.y0)>.8){res.m=p1;return res}
+  var bw=(b.x1-b.x0)*W,bh=(b.y1-b.y0)*H,pad=.07*Math.max(bw,bh),
+   x0=Math.max(0,Math.floor(b.x0*W-pad)),y0=Math.max(0,Math.floor(b.y0*H-pad)),x1=Math.min(W,Math.ceil(b.x1*W+pad)),y1=Math.min(H,Math.ceil(b.y1*H+pad));
+  res.rect={x:x0,y:y0,w:x1-x0,h:y1-y0};
+  setStatus("Step 2 of 3: cutting out the edges in detail...",null);
+  return runModel(src,x0,y0,x1-x0,y1-y0,false).then(function(a){
+   setStatus("Step 3 of 3: checking the other side...",null);
+   return runModel(src,x0,y0,x1-x0,y1-y0,true).then(function(c){
+    for(var i=0;i<a.length;i++)a[i]=(a[i]+c[i])*.5;res.m=a;return res})})})}
 
 function cleanMask(m,N){
- var n=N*N,i;for(i=0;i<n;i++){var v=m[i];v=v<.12?0:v>.88?1:smooth((v-.12)/.76);m[i]=v}
+ var n=N*N,i,k;for(i=0;i<n;i++){var v=m[i];v=v<.1?0:v>.7?1:smooth((v-.1)/.6);m[i]=v}
+ /* components: drop small blobs */
  var lab=new Int32Array(n),areas=[0],id=0,stack=new Int32Array(n),total=0;
  for(i=0;i<n;i++){if(m[i]>.3&&!lab[i]){id++;var sp=0,a=0;stack[sp++]=i;lab[i]=id;
    while(sp){var p=stack[--sp];a++;var px=p%N;
@@ -131,19 +161,35 @@ function cleanMask(m,N){
     if(p<n-N&&m[p+N]>.3&&!lab[p+N]){lab[p+N]=id;stack[sp++]=p+N}}
    areas[id]=a;total+=a}}
  var minA=total*.004;
- for(i=0;i<n;i++){if(lab[i]&&areas[lab[i]]<minA)m[i]=0;else if(!lab[i]&&m[i]>0){/* soft edge pixel: keep only if a neighbour is kept */var ok=false,px2=i%N;
+ for(i=0;i<n;i++){if(lab[i]&&areas[lab[i]]<minA)m[i]=0;else if(!lab[i]&&m[i]>0){var ok=false,px2=i%N;
    if(px2>0&&lab[i-1]&&areas[lab[i-1]]>=minA)ok=true;else if(px2<N-1&&lab[i+1]&&areas[lab[i+1]]>=minA)ok=true;else if(i>=N&&lab[i-N]&&areas[lab[i-N]]>=minA)ok=true;else if(i<n-N&&lab[i+N]&&areas[lab[i+N]]>=minA)ok=true;
    if(!ok)m[i]=0}}
- return m}
+ /* fill holes: any small see-through patch completely surrounded by jewellery is a stone or glass, not background */
+ var out=new Uint8Array(n),sp2=0;
+ function push(p){if(!out[p]&&m[p]<.5){out[p]=1;stack[sp2++]=p}}
+ for(i=0;i<N;i++){push(i);push(n-N+i);push(i*N);push(i*N+N-1)}
+ while(sp2){var q=stack[--sp2],qx=q%N;if(qx>0)push(q-1);if(qx<N-1)push(q+1);if(q>=N)push(q-N);if(q<n-N)push(q+N)}
+ var seen=new Uint8Array(n);
+ for(i=0;i<n;i++){if(!out[i]&&m[i]<.5&&!seen[i]){var h=[],sp3=0;stack[sp3++]=i;seen[i]=1;
+   while(sp3){var r=stack[--sp3];h.push(r);var rx=r%N;
+    if(rx>0&&!out[r-1]&&m[r-1]<.5&&!seen[r-1]){seen[r-1]=1;stack[sp3++]=r-1}
+    if(rx<N-1&&!out[r+1]&&m[r+1]<.5&&!seen[r+1]){seen[r+1]=1;stack[sp3++]=r+1}
+    if(r>=N&&!out[r-N]&&m[r-N]<.5&&!seen[r-N]){seen[r-N]=1;stack[sp3++]=r-N}
+    if(r<n-N&&!out[r+N]&&m[r+N]<.5&&!seen[r+N]){seen[r+N]=1;stack[sp3++]=r+N}}
+   if(h.length<total*.02)for(k=0;k<h.length;k++)m[h[k]]=1}}
+ /* tighten the edge by about one pixel so no cream/green fringe is left */
+ var e=new Float32Array(n);
+ for(i=0;i<n;i++){var xx=i%N,mn=m[i];if(mn>0){if(xx>0&&m[i-1]<mn)mn=m[i-1];if(xx<N-1&&m[i+1]<mn)mn=m[i+1];if(i>=N&&m[i-N]<mn)mn=m[i-N];if(i<n-N&&m[i+N]<mn)mn=m[i+N]}e[i]=.4*m[i]+.6*mn}
+ return e}
 
-function buildCut(m,N){
+function buildCut(m,N,R){
  var W=S.src.width,H=S.src.height,mc=cv(N,N),mx=mc.getContext("2d"),id=mx.createImageData(N,N),o=id.data,i,minx=N,miny=N,maxx=0,maxy=0;
  for(i=0;i<N*N;i++){o[i*4]=o[i*4+1]=o[i*4+2]=255;var a=m[i];o[i*4+3]=Math.round(a*255);if(a>.1){var x=i%N,y=(i/N)|0;if(x<minx)minx=x;if(x>maxx)maxx=x;if(y<miny)miny=y;if(y>maxy)maxy=y}}
  mx.putImageData(id,0,0);
- var cut=cv(W,H),cx=cut.getContext("2d");cx.drawImage(S.src,0,0);cx.globalCompositeOperation="destination-in";cx.imageSmoothingQuality="high";cx.drawImage(mc,0,0,W,H);
+ var cut=cv(W,H),cx=cut.getContext("2d");cx.drawImage(S.src,0,0);cx.globalCompositeOperation="destination-in";cx.imageSmoothingQuality="high";cx.drawImage(mc,R.x,R.y,R.w,R.h);
  S.cut=cut;if(maxx<=minx||maxy<=miny)return false;
- var pad=8;S.bbox={x:Math.max(0,Math.floor(minx/N*W)-pad),y:Math.max(0,Math.floor(miny/N*H)-pad)};
- S.bbox.w=Math.min(W-S.bbox.x,Math.ceil((maxx+1)/N*W)+pad-S.bbox.x);S.bbox.h=Math.min(H-S.bbox.y,Math.ceil((maxy+1)/N*H)+pad-S.bbox.y);return true}
+ var pad=8,bx0=R.x+minx/N*R.w,by0=R.y+miny/N*R.h,bx1=R.x+(maxx+1)/N*R.w,by1=R.y+(maxy+1)/N*R.h;S.bbox={x:Math.max(0,Math.floor(bx0)-pad),y:Math.max(0,Math.floor(by0)-pad)};
+ S.bbox.w=Math.min(W-S.bbox.x,Math.ceil(bx1)+pad-S.bbox.x);S.bbox.h=Math.min(H-S.bbox.y,Math.ceil(by1)+pad-S.bbox.y);return true}
 
 /* ---------- upload flow ---------- */
 function loadImage(file){
@@ -157,9 +203,8 @@ function handleFile(file){
  loadImage(file).then(function(img){
   var w=img.width,h=img.height,k=Math.min(1,MAXSRC/Math.max(w,h));S.src=cv(Math.round(w*k),Math.round(h*k));S.src.getContext("2d").drawImage(img,0,0,S.src.width,S.src.height);
   return loadModel()}).then(function(){
-  setStatus("Finding the jewellery... this can take 20 to 40 seconds on a phone.",null);
-  return new Promise(function(r){setTimeout(r,60)}).then(function(){return runModel(S.src)})}).then(function(m){
-  var N=1024;m=cleanMask(m,N);if(!buildCut(m,N))throw new Error("empty");
+  return segment(S.src)}).then(function(r){
+  var N=1024,m=cleanMask(r.m,N);if(!buildCut(m,N,r.rect))throw new Error("empty");
   S.hist=[];S.scale=1;S.dx=0;S.dy=0;S.busy=false;show("statusbox",false);show("editor",true);setFormat(S.fmt);
   $("editor").scrollIntoView({behavior:"smooth",block:"start"})}).catch(function(e){
   S.busy=false;show("drop",true);setStatus("Sorry, that photo could not be processed. Try another photo, or a plain-background photo. ("+(e&&e.message?e.message:"error")+")",null);console.error(e)})}
