@@ -504,3 +504,5 @@ html{scroll-behavior:smooth}
 .bgt-note{margin:18px 0 0;font-size:.88rem;color:var(--muted);max-width:80ch}
 @media(max-width:900px){.bgt-ed{grid-template-columns:1fr}.bgt-stage canvas{max-height:70vh}}
 .bgt [hidden],.bgt-status[hidden],.bgt-ed[hidden],.bgt-drop[hidden]{display:none!important}
+
+.logo img{display:block;height:54px;width:auto}.logo{line-height:0}@media(max-width:700px){.logo img{height:42px}}footer .logo img{height:64px}footer .logo{margin-bottom:14px}
