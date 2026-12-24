@@ -508,3 +508,12 @@ html{scroll-behavior:smooth}
 .logo img{display:block;height:54px;width:auto}.logo{line-height:0}@media(max-width:700px){.logo img{height:42px}}footer .logo img{height:64px}footer .logo{margin-bottom:14px}
 
 .fsoc{margin:14px 0 0}.fsoc a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid rgba(255,244,224,.4);border-radius:50%;color:#FFF4E0;transition:background .2s,color .2s,border-color .2s}.fsoc a:hover,.fsoc a:focus-visible{background:#C69A50;border-color:#C69A50;color:#2C0816}
+/* tools: tables + diamond outline */
+.tbl{overflow-x:auto;margin:14px 0 8px;border:1px solid var(--mist);border-radius:14px;background:#fff;max-width:760px}
+.tbl table{width:100%;border-collapse:collapse;font-size:.95rem;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{padding:10px 14px;text-align:left;white-space:nowrap}
+.tbl th{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);border-bottom:1.5px solid var(--mist)}
+.tbl td{border-bottom:1px solid var(--mist)}.tbl tr:last-child td{border-bottom:0}
+.dvis{display:flex;justify-content:center;align-items:center;min-height:120px;margin:4px 0 6px;overflow:hidden}
+.dvis svg{max-width:100%;height:auto}
+@media(min-width:1240px){#megat .mega-in{grid-template-columns:repeat(5,minmax(0,1fr))}}

@@ -22,6 +22,12 @@ Notes: Service pages describe what we offer and how we work. Pricing and timelin
 - [Gifting Budget Calculator](https://jewellerstudio.com/tools/gifting-budget-calculator/): Plan customer, wedding or staff gifts with packaging, GST, spares and a budget check
 - [Compare Two Jewellery Quotes](https://jewellerstudio.com/tools/compare-jewellery-quotes/): See which jewellery quote is really cheaper after purity, making charges, wastage and GST
 - [Old Gold Exchange Calculator](https://jewellerstudio.com/tools/old-gold-exchange-calculator/): Old gold value with purity, stone weight and deduction
+- [Ring Size Converter](https://jewellerstudio.com/tools/ring-size-converter/): Ring size in India, US, UK and EU with finger size in mm
+- [Gold Purity (Karat) Converter](https://jewellerstudio.com/tools/gold-purity-karat-converter/): 24K, 22K, 18K, 14K as percent and hallmark, with pure gold content
+- [Gold Weight Converter](https://jewellerstudio.com/tools/gold-weight-converter/): Grams, tola, troy ounce and pavan
+- [Making Charge and Wastage Calculator](https://jewellerstudio.com/tools/making-charge-wastage-calculator/): Real cost of making charges and wastage
+- [GST on Jewellery Calculator](https://jewellerstudio.com/tools/gst-on-jewellery-calculator/): Split a jewellery bill into gold, making and GST
+- [Diamond Carat to mm Size Chart](https://jewellerstudio.com/tools/diamond-carat-to-mm-size-chart/): Diamond size in mm by carat and shape
 
 ## Guides
 - [Blog](https://jewellerstudio.com/blog/): All guides for jewellers and jewellery buyers (new articles are listed here and in the blog sitemap)
