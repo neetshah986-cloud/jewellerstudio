@@ -517,3 +517,8 @@ html{scroll-behavior:smooth}
 .dvis{display:flex;justify-content:center;align-items:center;min-height:120px;margin:4px 0 6px;overflow:hidden}
 .dvis svg{max-width:100%;height:auto}
 @media(min-width:1240px){#megat .mega-in{grid-template-columns:repeat(5,minmax(0,1fr))}}
+/* blog: author box */
+.prose .abox{margin:36px 0 8px;padding:18px 20px;background:#fff;border:1px solid var(--mist);border-left:6px solid var(--gold);border-radius:14px;font-size:.93rem;color:var(--muted)}
+.prose .abox p{margin:0 0 8px;max-width:none}.prose .abox .abox-s{margin:12px 0 4px;color:var(--ink)}
+.prose .abox ul{margin:0;padding-left:20px}.prose .abox li{margin:3px 0}
+.prose .tbl{max-width:none}
