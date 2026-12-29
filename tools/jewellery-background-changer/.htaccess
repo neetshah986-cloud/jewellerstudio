@@ -1,13 +1,14 @@
+# Scenes end in .pic because the CDN shrinks .jpg files, which would spoil print quality.
 # Jewellery photo studio: WebAssembly, workers and cross-origin isolation (threads). For this folder only.
 AddType application/javascript .mjs
 AddType application/wasm .wasm
-AddType application/octet-stream .bin .onnx
+AddType application/octet-stream .bin .onnx .pic
 <IfModule mod_deflate.c>
 AddOutputFilterByType DEFLATE application/wasm
 </IfModule>
 Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
 Header always set Cross-Origin-Opener-Policy "same-origin"
 Header always set Cross-Origin-Embedder-Policy "require-corp"
-<FilesMatch "\.(bin|onnx|wasm|mjs)$">
+<FilesMatch "\.(bin|pic|onnx|wasm|mjs)$">
   Header set Cache-Control "public, max-age=31536000, immutable"
 </FilesMatch>
