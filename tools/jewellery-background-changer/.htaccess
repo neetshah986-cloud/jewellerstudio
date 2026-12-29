@@ -1,10 +1,13 @@
-# Background changer: needs WebAssembly + workers + cross-origin isolation (threads). Scoped to this folder only.
+# Jewellery photo studio: WebAssembly, workers and cross-origin isolation (threads). For this folder only.
 AddType application/javascript .mjs
 AddType application/wasm .wasm
-AddType application/octet-stream .onnx
+AddType application/octet-stream .bin .onnx
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE application/wasm
+</IfModule>
 Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
 Header always set Cross-Origin-Opener-Policy "same-origin"
 Header always set Cross-Origin-Embedder-Policy "require-corp"
-<FilesMatch "\.(onnx|wasm|mjs)$">
+<FilesMatch "\.(bin|onnx|wasm|mjs)$">
   Header set Cache-Control "public, max-age=31536000, immutable"
 </FilesMatch>
