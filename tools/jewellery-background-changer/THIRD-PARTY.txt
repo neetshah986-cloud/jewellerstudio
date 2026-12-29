@@ -1,0 +1,9 @@
+Jewel Studio includes these open-source components, all licensed for commercial use:
+BiRefNet (lite, general; changed by us to use less memory and with weights stored as 8-bit numbers) - MIT License - Copyright (c) 2024 ZhengPeng - https://github.com/ZhengPeng7/BiRefNet
+IS-Net / DIS (isnet-general-use; weights stored by us at half precision) - Apache License 2.0 - Xuebin Qin et al. - https://github.com/xuebinqin/DIS
+ONNX Runtime - MIT License - Copyright (c) Microsoft Corporation
+DirectML - Microsoft redistributable licence, shipped with ONNX Runtime
+Electron - MIT License - Copyright (c) Electron contributors, GitHub Inc.
+Marqo-FashionSigLIP (picture part, changed by us to half precision; tells jewellery from props) - Apache License 2.0 - Marqo - https://huggingface.co/Marqo/marqo-fashionSigLIP
+The AI models (people) are fictional. They were made with Z-Image-Turbo by Tongyi-MAI and FLUX.2 [klein] 4B by Black Forest Labs, both Apache License 2.0, and enlarged with Real-ESRGAN, BSD 3-Clause License, Copyright (c) 2021 Xintao Wang.
+The concept scenes and display busts were made for Jewel Studio.

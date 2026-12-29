@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jewellery Background Changer (Beta) | Jeweller Studio</title>
-<meta name="description" content="Beta test tool: change the background of a jewellery photo to velvet, marble, Diwali, wedding and more. Works best on plain white backgrounds.">
+<meta name="description" content="Beta tool: describe your idea and put your jewellery photo on velvet, marble, Diwali and wedding scenes, or on a model. Runs on your device.">
 <link rel="canonical" href="https://jewellerstudio.com/tools/jewellery-background-changer/">
 <meta name="theme-color" content="#4A1224">
 <meta property="og:type" content="website"><meta property="og:image" content="https://jewellerstudio.com/assets/og-default.jpg?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Jeweller Studio: We Make Jewellers Shine."><meta property="og:site_name" content="Jeweller Studio"><meta property="og:url" content="https://jewellerstudio.com/tools/jewellery-background-changer/">
-<meta property="og:title" content="Jewellery Background Changer (Beta) | Jeweller Studio"><meta property="og:description" content="Beta test tool: change the background of a jewellery photo to velvet, marble, Diwali, wedding and more. Works best on plain white backgrounds.">
+<meta property="og:title" content="Jewellery Background Changer (Beta) | Jeweller Studio"><meta property="og:description" content="Beta tool: describe your idea and put your jewellery photo on velvet, marble, Diwali and wedding scenes, or on a model. Runs on your device.">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://jewellerstudio.com/assets/og-default.jpg?v=2">
 <link rel="icon" href="/favicon.ico?v=2" sizes="48x48"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?v=2"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="stylesheet" href="/assets/style.css?v=65">
 
 <noscript><style>.burger,.cat-t,.nav-chev,.nav-btn,.mega,.dd{display:none!important}header#hdr{position:static!important}nav#nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:6px 18px;padding:0!important;margin:0!important;background:none;overflow:visible;width:100%;order:3}.bar{flex-wrap:wrap}header#hdr .bar{height:auto!important;padding-top:8px;padding-bottom:8px}.nav-item{border:0!important;padding:0!important}</style></noscript>
-<style>.bgt-beta{background:#FFF6DF;border:1px solid #D9B45A;border-radius:14px;padding:16px 20px;margin:0 0 22px;color:#3b2a10}.bgt-beta b{display:block;font-size:1.02rem;margin-bottom:4px}.bgt-beta p{margin:.35em 0 0;line-height:1.5}.bgt-tag{display:inline-block;background:#8A5A00;color:#fff;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:99px;margin-bottom:10px}</style></head>
+<link rel="stylesheet" href="/tools/jewellery-background-changer/app.css?v=3"></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header id="hdr">
@@ -44,29 +44,34 @@
  </div>
 </header>
 <main id="main">
-<section class="phero"><div class="wrap">
-<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Free Tools</a></li><li aria-current="page">Background Changer</li></ol></nav>
-<div class="hgrid"><div><span class="bgt-tag">Beta · Testing mode</span><h1>Change the background of your jewellery photo</h1><p class="lead">Upload a photo, choose a concept, and download a ready-to-post image. It runs on your device, so your photo is never uploaded.</p></div></div>
+<section class="phero jst-hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Free Tools</a></li><li aria-current="page">Background Changer <span class="jst-tag">Beta</span></li></ol></nav>
+<h1>Change the background of your jewellery photo</h1><p class="lead">Add a photo and describe your idea. Get a clean background, a concept shoot, or your jewellery worn by a model. It all runs on your device, so your photo is never uploaded.</p>
 </div></section>
-<section class="block"><div class="wrap">
-<div class="bgt">
-<div class="bgt-beta" role="note"><b>This tool is in testing mode</b><p>It is still being built, so it is not perfect yet and the cut-out can be wrong. <strong>Right now it only works properly on photos with a plain, clean white background.</strong> Photos with props, paper, ribbon or flowers behind the jewellery may not cut correctly.</p><p>Tried it and found a problem? <a href="https://wa.me/919029872736?text=Hi%20Jeweller%20Studio%2C%20I%20tried%20the%20background%20changer%20and%20" target="_blank" rel="noopener">Tell us on WhatsApp</a>. It helps us improve it.</p></div>
-<div class="bgt-drop" id="drop"><div><p class="bgt-big">Drop your jewellery photo here</p><p class="bgt-sub">JPG, PNG or WebP. Testing mode: works only on plain white background photos.</p><label class="btn bgt-pick" for="file">Choose a photo</label><input id="file" type="file" accept="image/*" class="sr-only"></div></div>
-<div class="bgt-status" id="statusbox" hidden><p id="status" role="status" aria-live="polite">Reading your photo...</p><div class="bgt-bar" id="bar" hidden><i></i></div></div>
-<div class="bgt-ed" id="editor" hidden>
-<div class="bgt-stage"><canvas id="stage" width="1080" height="1080" aria-label="Your jewellery on the new background"></canvas><p class="bgt-hint">Drag the jewellery to move it. Switch to Erase or Restore to fix the edges.</p></div>
-<div class="bgt-panel">
-<h2 class="bgt-h">Concept</h2><div class="bgt-chips" id="concepts"></div>
-<h2 class="bgt-h">Format</h2><div class="bgt-seg"><button type="button" data-fmt="1:1" aria-pressed="true">Square 1:1</button><button type="button" data-fmt="4:5" aria-pressed="false">Post 4:5</button><button type="button" data-fmt="9:16" aria-pressed="false">Story 9:16</button></div>
-<h2 class="bgt-h">Size and shadow</h2><div class="bgt-row"><input id="scale" type="range" min="0.4" max="1.6" step="0.02" value="1" aria-label="Jewellery size"><label class="bgt-chk"><input id="shadow" type="checkbox" checked> Shadow</label></div>
-<h2 class="bgt-h">Touch-up</h2><div class="bgt-seg"><button type="button" data-tool="move" aria-pressed="true">Move</button><button type="button" data-tool="erase" aria-pressed="false">Erase</button><button type="button" data-tool="restore" aria-pressed="false">Restore</button></div>
-<div class="bgt-row" id="brushrow" hidden><input id="brush" type="range" min="14" max="120" step="2" value="46" aria-label="Brush size"><button type="button" class="bgt-ghost" id="undo" disabled>Undo</button></div>
-<div class="bgt-act"><button type="button" class="btn" id="dl">Download image</button><a class="btn ghost bgt-wa" id="wa" href="https://wa.me/919029872736" target="_blank" rel="noopener">Need 100 photos done? Message us</a><button type="button" class="bgt-ghost" id="again">Start with another photo</button></div>
+<section class="block jst-block"><div class="wrap">
+<div class="jst" id="studio">
+<aside id="side" aria-label="Your shoots"><button type="button" id="fresh">New shoot</button><p class="jst-side-h">Your shoots</p><div id="recent"></div><button type="button" id="prefs" aria-expanded="false" aria-controls="settings">Settings and logo</button></aside>
+<div class="jst-main">
+<div id="talk" tabindex="-1"><section id="hello"><label class="jst-drop" for="file"><span><span class="jst-big" style="display:block">Drop your jewellery photo here</span><span class="jst-sub" style="display:block">JPG, PNG or WebP. Take it in daylight, with the piece filling most of the picture.</span><span class="btn">Choose a photo</span></span></label>
+<div><h2 class="jst-h">Or start with an idea</h2><div class="jst-ideas" id="ideas"></div></div></section><div id="feed" role="log" aria-live="polite"></div></div>
+<div class="jst-foot"><div id="load" role="status" hidden><p></p><progress max="1" value="0"></progress></div>
+<form id="composer"><div id="chips"></div><div class="line"><button type="button" id="plus" aria-label="Add photos" title="Add photos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><textarea id="ask" rows="1" placeholder="Describe your idea, like &ldquo;on a bride&rdquo; or &ldquo;black marble&rdquo;" aria-label="Describe your idea"></textarea><button id="send" aria-label="Send" title="Send" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div></form>
+<div class="jst-opts" id="formats" role="group" aria-label="Picture format"><button type="button" data-fmt="4:5" aria-pressed="true">Post 4:5</button><button type="button" data-fmt="1:1" aria-pressed="false">Square 1:1</button><button type="button" data-fmt="9:16" aria-pressed="false">Story 9:16</button><span></span><button type="button" id="prefs2">Settings</button></div></div>
+<input id="file" type="file" accept="image/jpeg,image/png,image/webp,image/avif,.heic,.heif" multiple class="sr-only" tabindex="-1" aria-label="Choose photos">
 </div></div>
 <noscript><p>This tool needs JavaScript. Please turn it on to use it.</p></noscript>
-</div>
-<p class="bgt-note">Your photo stays on your device and is never uploaded. The first photo downloads a 44 MB cut-out model once, then it is stored in your browser. Fine parts such as pearls and thin chains can need a touch-up with the Restore brush.</p>
+<div class="jst-cta"><a class="btn ghost" href="https://wa.me/919029872736?text=Hi%20Jeweller%20Studio%2C%20I%20have%20many%20jewellery%20photos%20to%20be%20done." target="_blank" rel="noopener">Need 100 photos done? Message us</a><a href="https://wa.me/919029872736?text=Hi%20Jeweller%20Studio%2C%20I%20tried%20the%20background%20changer%20and%20" target="_blank" rel="noopener">Found a problem? Tell us on WhatsApp</a></div>
+<p class="jst-note">Your photo stays on your device and is never uploaded. The first photo downloads the picture engine once (about 100 MB, so Wi-Fi is best), then your browser keeps it. The people in model pictures are made by AI. Always check the finished picture against your piece before you post it.</p>
 </div></section>
+<div class="jst-top"><div id="settings" hidden role="dialog" aria-label="Settings"><h2>Settings</h2><label>Cut-out <select id="mode"><option value="best">Finest</option><option value="fast">Light, for phones</option></select></label>
+<label>Picture format <select id="shape"><option value="4:5" selected>Post 4:5</option><option value="1:1">Square 1:1</option><option value="9:16">Story 9:16</option><option value="16:9">Banner 16:9</option></select></label>
+<label class="c" id="gpuRow" hidden><input id="gpu" type="checkbox"> Use the graphics card</label><label class="c"><input id="gaps" type="checkbox"> Clear coloured cloth from small gaps</label><p>Leave this off if a stone has the same colour as the cloth.</p>
+<div class="logo"><span>Your shop logo</span><button type="button" id="logoPick">Choose</button><button type="button" id="logoOff" disabled>Remove</button><div id="logoShow"></div></div><label>Logo place <select id="logoAt" disabled><option value="br">Bottom right</option><option value="bl">Bottom left</option><option value="bc">Bottom centre</option><option value="tr">Top right</option><option value="tl">Top left</option><option value="tc">Top centre</option></select></label><p>The logo goes on every new picture and saved file.</p><p id="about"></p><button type="button" id="prefsDone">Done</button></div>
+<div id="editor" hidden role="dialog" aria-label="Edit photo"><header><button type="button" id="close">Done</button><span id="hint" role="status"></span><button type="button" id="saveOne" class="main">Download</button></header>
+<div class="work"><section id="stage"><canvas id="view" tabindex="0" aria-label="Photo"></canvas></section>
+<aside><h3>Pieces in this photo</h3><div id="parts"></div><h3>Size and shadow</h3><label class="s">Size <input id="size" type="range" min="30" max="250" value="100"></label><label class="s">Turn <input id="turn" type="range" min="-180" max="180" value="0"></label><label class="s">Shadow <input id="shadow" type="range" min="0" max="200" value="100"></label><label class="s">Brightness <input id="bright" type="range" min="-40" max="40" value="0"></label>
+<h3>Touch-up</h3><div id="tools"><button type="button" data-tool="move" aria-pressed="true">Move</button><button type="button" data-tool="add" title="Click a lost pearl or stone to bring it back">Bring back</button><button type="button" data-tool="gap" title="Click old cloth left in a gap to clear it">Clear gap</button><button type="button" data-tool="stand" title="Click a stand or ribbon to remove it">Clear stand</button><button type="button" data-tool="round" title="Draw round a lost part">Draw to keep</button><button type="button" data-tool="hole" title="Draw round something left over">Draw to clear</button><button type="button" data-tool="erase">Erase</button><button type="button" data-tool="restore">Restore</button></div><label class="s">Brush <input id="brush" type="range" min="4" max="120" value="28"></label><div class="two"><button type="button" id="undo">Undo</button><button type="button" id="reset">Reset position</button></div></aside></div></div>
+<div id="drop" hidden><p>Drop your photos</p></div></div>
 </main>
 <footer>
  <div class="wrap">
@@ -85,5 +90,5 @@
 </footer>
 <script src="/assets/site.js?v=6" defer></script>
 
-<script src="/tools/jewellery-background-changer/ort/ort.wasm.min.js"></script><script src="/tools/jewellery-background-changer/bgtool.js?v=5" defer></script></body>
+<script src="/tools/jewellery-background-changer/app.js?v=3" defer></script></body>
 </html>
