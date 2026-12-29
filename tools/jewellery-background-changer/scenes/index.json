@@ -4491,7 +4491,8 @@
   "near": 1.12
  },
  {
-  "id": "finger_marble_soft", "tipsUp": 1,
+  "id": "finger_marble_soft",
+  "tipsUp": 1,
   "group": "model",
   "tags": [
    "hand",
@@ -13529,7 +13530,8 @@
   ]
  },
  {
-  "id": "hand_shoulder_emerald_garden", "tipsUp": 1,
+  "id": "hand_shoulder_emerald_garden",
+  "tipsUp": 1,
   "group": "model",
   "tags": [
    "hand",
@@ -19581,5 +19583,231 @@
   "tilt": 0.5,
   "stand": true,
   "near": 1.1
+ },
+ {
+  "id": "beach_wet_sand",
+  "group": "concept",
+  "tags": [
+   "beach",
+   "sea",
+   "ocean",
+   "waves",
+   "water",
+   "sand",
+   "shells",
+   "shell",
+   "sunset",
+   "golden",
+   "summer",
+   "evening",
+   "goa",
+   "real"
+  ],
+  "name": "Beach at golden sunset",
+  "file": "beach_wet_sand.jpg",
+  "light": [
+   0.4,
+   0.95
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.52,
+   0.52,
+   0.8
+  ],
+  "cast": true
+ },
+ {
+  "id": "snow_pine",
+  "group": "concept",
+  "tags": [
+   "snow",
+   "winter",
+   "pine",
+   "branch",
+   "branches",
+   "cold",
+   "white",
+   "ice",
+   "frost",
+   "christmas",
+   "cool",
+   "real"
+  ],
+  "name": "Fresh snow and pine",
+  "file": "snow_pine.jpg",
+  "light": [
+   0.45,
+   0.85
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.47,
+   0.6,
+   0.78
+  ],
+  "cast": true
+ },
+ {
+  "id": "gift_box_ribbon",
+  "group": "concept",
+  "tags": [
+   "gift",
+   "gifts",
+   "box",
+   "present",
+   "ribbon",
+   "satin",
+   "birthday",
+   "anniversary",
+   "valentine",
+   "wedding",
+   "cream",
+   "gold",
+   "real"
+  ],
+  "name": "Gift box with satin ribbon",
+  "file": "gift_box_ribbon.jpg",
+  "light": [
+   0.4,
+   0.9
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.62,
+   0.74
+  ],
+  "cast": true
+ },
+ {
+  "id": "christmas_red_ribbon",
+  "group": "concept",
+  "tags": [
+   "christmas",
+   "xmas",
+   "red",
+   "ribbon",
+   "green",
+   "pine",
+   "festive",
+   "holiday",
+   "winter",
+   "real",
+   "newyear"
+  ],
+  "name": "Christmas red and green",
+  "file": "christmas_red_ribbon.jpg",
+  "light": [
+   0.45,
+   0.85
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.52,
+   0.62,
+   0.78
+  ],
+  "cast": true
+ },
+ {
+  "id": "night_sky_blue",
+  "group": "concept",
+  "tags": [
+   "midnight",
+   "blue",
+   "paper",
+   "navy",
+   "dark",
+   "gold",
+   "royal",
+   "modern",
+   "minimal"
+  ],
+  "name": "Midnight blue paper",
+  "file": "night_sky_blue.jpg",
+  "light": [
+   0.6,
+   0.75
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.52,
+   0.84
+  ],
+  "cast": true
+ },
+ {
+  "id": "leaves_dew",
+  "group": "concept",
+  "tags": [
+   "green",
+   "leaves",
+   "leaf",
+   "dew",
+   "water",
+   "drops",
+   "rain",
+   "nature",
+   "garden",
+   "forest",
+   "jungle",
+   "monsoon",
+   "tropical",
+   "fresh",
+   "real"
+  ],
+  "name": "Green leaves with dew",
+  "file": "leaves_dew.jpg",
+  "light": [
+   0.6,
+   0.75
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.52,
+   0.84
+  ],
+  "cast": true
+ },
+ {
+  "id": "water_ripples",
+  "group": "concept",
+  "tags": [
+   "water",
+   "pool",
+   "ripples",
+   "ripple",
+   "aqua",
+   "blue",
+   "splash",
+   "wet",
+   "turquoise",
+   "fresh",
+   "summer",
+   "real"
+  ],
+  "name": "Clear water ripples",
+  "file": "water_ripples.jpg",
+  "light": [
+   0.6,
+   0.75
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.48,
+   0.56,
+   0.8
+  ],
+  "cast": true
  }
 ]
