@@ -38,7 +38,8 @@
    "sun",
    "modern",
    "real",
-   "premium"
+   "premium",
+   "podium"
   ],
   "name": "White marble, morning sun",
   "file": "white_marble_sun.jpg",
@@ -60,6 +61,10 @@
    0.15,
    0.89,
    0.85
+  ],
+  "top": [
+   0.08,
+   0.91
   ]
  },
  {
@@ -217,7 +222,11 @@
    0.86
   ],
   "cast": true,
-  "sun": 1
+  "sun": 1,
+  "top": [
+   0.27,
+   0.87
+  ]
  },
  {
   "id": "marigold_brass",
@@ -2158,7 +2167,8 @@
    "luxury",
    "modern",
    "real",
-   "premium"
+   "premium",
+   "podium"
   ],
   "name": "Black stone and gold",
   "file": "black_stone_gold.jpg",
@@ -2179,6 +2189,10 @@
    0.08,
    0.79,
    0.89
+  ],
+  "top": [
+   0.14,
+   0.84
   ]
  },
  {
@@ -2389,8 +2403,8 @@
     0.6375
    ],
    [
-    0.5889,
-    0.6016
+    0.5847,
+    0.6041
    ]
   ],
   "wrist": [
@@ -2853,12 +2867,12 @@
   ],
   "ears": [
    [
-    0.3726,
-    0.2954
+    0.3774,
+    0.3114
    ],
    [
-    0.635,
-    0.2883
+    0.6381,
+    0.3032
    ]
   ],
   "tika": [
@@ -4446,12 +4460,12 @@
   ],
   "finger": [
    [
-    0.396,
-    0.64
+    0.3938,
+    0.6487
    ],
    [
-    0.489,
-    0.617
+    0.4837,
+    0.632
    ]
   ],
   "mask": "wrist_henna_wine.mask.png"
@@ -5669,8 +5683,8 @@
     0.6216
    ],
    [
-    0.521,
-    0.6112
+    0.5163,
+    0.6117
    ]
   ],
   "wrist": [
@@ -5718,8 +5732,8 @@
   "shade": 0.95,
   "finger": [
    [
-    0.381,
-    0.688
+    0.3884,
+    0.6894
    ],
    [
     0.455,
@@ -5864,8 +5878,8 @@
     0.3993
    ],
    [
-    0.6923,
-    0.393
+    0.6859,
+    0.4002
    ]
   ],
   "tika": [
@@ -7558,8 +7572,8 @@
   "shade": 1,
   "finger": [
    [
-    0.418,
-    0.612
+    0.4232,
+    0.6112
    ],
    [
     0.523,
@@ -8117,12 +8131,12 @@
   "shade": 0.95,
   "finger": [
    [
-    0.387,
-    0.615
+    0.3939,
+    0.6144
    ],
    [
-    0.486,
-    0.606
+    0.4781,
+    0.6067
    ]
   ],
   "wrist": [
@@ -8768,8 +8782,8 @@
   ],
   "ears": [
    [
-    0.742,
-    0.394
+    0.7423,
+    0.3901
    ]
   ],
   "turn": -0.35,
@@ -8920,8 +8934,8 @@
   ],
   "ears": [
    [
-    0.455,
-    0.406
+    0.4532,
+    0.3953
    ]
   ],
   "turn": 0.35,
@@ -9215,7 +9229,7 @@
   ],
   "finger": [
    [
-    0.445,
+    0.4487,
     0.651
    ],
    [
@@ -9458,12 +9472,12 @@
   ],
   "ears": [
    [
-    0.3385,
-    0.3951
+    0.328,
+    0.4049
    ],
    [
-    0.6984,
-    0.3909
+    0.6913,
+    0.4029
    ]
   ],
   "tika": [
@@ -10911,8 +10925,8 @@
   ],
   "finger": [
    [
-    0.376,
-    0.646
+    0.383,
+    0.6464
    ],
    [
     0.4535,
@@ -11820,12 +11834,12 @@
   ],
   "ears": [
    [
-    0.294,
-    0.4353
+    0.2746,
+    0.4312
    ],
    [
-    0.7269,
-    0.4347
+    0.7143,
+    0.4415
    ]
   ],
   "tika": [
@@ -12275,12 +12289,12 @@
   ],
   "ears": [
    [
-    0.2892,
-    0.4316
+    0.2916,
+    0.4598
    ],
    [
-    0.7231,
-    0.4206
+    0.718,
+    0.4471
    ]
   ],
   "tika": [
@@ -13230,8 +13244,8 @@
   "shade": 0.88,
   "ears": [
    [
-    0.537,
-    0.5025
+    0.5525,
+    0.5003
    ]
   ],
   "face": 0.55,
@@ -13679,6 +13693,10 @@
    0.45,
    0.52,
    0.74
+  ],
+  "top": [
+   0.03,
+   0.7
   ]
  },
  {
@@ -13716,6 +13734,10 @@
    0.08,
    0.9,
    0.89
+  ],
+  "top": [
+   0.1,
+   0.9
   ]
  },
  {
@@ -13730,7 +13752,8 @@
    "modern",
    "minimal",
    "sun",
-   "real"
+   "real",
+   "podium"
   ],
   "name": "Blush stone tray",
   "file": "blush_stone_shadow.jpg",
@@ -13934,8 +13957,8 @@
   ],
   "ears": [
    [
-    0.3625,
-    0.3284
+    0.3652,
+    0.331
    ],
    [
     0.6741,
@@ -14155,7 +14178,7 @@
   "file": "garba_mirrorwork_night.jpg",
   "neck": [
    [
-    0.4131,
+    0.4212,
     0.4711
    ],
    [
@@ -14165,12 +14188,12 @@
   ],
   "ears": [
    [
-    0.378,
-    0.3131
+    0.381,
+    0.323
    ],
    [
-    0.6913,
-    0.3093
+    0.6901,
+    0.3186
    ]
   ],
   "tika": [
@@ -14256,40 +14279,44 @@
   "outline": [
    [
     [
-     0.4127,
-     0.4722
+     0.3727,
+     0.5026
     ],
     [
-     0.4126,
-     0.4648
+     0.3881,
+     0.4964
     ],
     [
-     0.4104,
-     0.4544
+     0.4022,
+     0.4891
     ],
     [
-     0.4075,
-     0.4413
+     0.412,
+     0.4812
     ],
     [
-     0.409,
-     0.4306
+     0.4198,
+     0.4733
     ],
     [
-     0.4108,
-     0.4178
+     0.4254,
+     0.4644
     ],
     [
-     0.4164,
-     0.4081
+     0.4289,
+     0.4531
     ],
     [
-     0.4233,
-     0.3985
+     0.431,
+     0.4374
     ],
     [
-     0.4319,
-     0.3899
+     0.4317,
+     0.4177
+    ],
+    [
+     0.4324,
+     0.3952
     ]
    ],
    [
@@ -14374,6 +14401,7 @@
    "bride",
    "bridal",
    "wedding",
+   "rajasthani",
    "rajasthan",
    "jaipur",
    "palace",
@@ -15234,8 +15262,8 @@
     0.2548
    ],
    [
-    0.6372,
-    0.2503
+    0.6366,
+    0.2568
    ]
   ],
   "tika": [
@@ -16393,8 +16421,8 @@
   ],
   "ears": [
    [
-    0.3985,
-    0.2407
+    0.3932,
+    0.247
    ],
    [
     0.6472,
@@ -17213,12 +17241,12 @@
   ],
   "ears": [
    [
-    0.3599,
-    0.3345
+    0.3616,
+    0.3389
    ],
    [
-    0.6646,
-    0.3289
+    0.6622,
+    0.3327
    ]
   ],
   "tika": [
@@ -19300,8 +19328,8 @@
     0.082
    ],
    [
-    0.787,
-    0.085
+    0.7829,
+    0.0719
    ]
   ],
   "face": 0.49,
@@ -19507,8 +19535,8 @@
   "shade": 0.9,
   "ears": [
    [
-    0.72,
-    0.51
+    0.7203,
+    0.5039
    ]
   ],
   "face": 0.56,
@@ -19741,7 +19769,11 @@
    0.52,
    0.84
   ],
-  "cast": true
+  "cast": true,
+  "top": [
+   0.06,
+   0.92
+  ]
  },
  {
   "id": "leaves_dew",
@@ -19808,6 +19840,2636 @@
    0.56,
    0.8
   ],
+  "cast": true,
+  "top": [
+   0,
+   0.6
+  ]
+ },
+ {
+  "id": "red_velvet_folds",
+  "group": "concept",
+  "tags": [
+   "red",
+   "velvet",
+   "royal",
+   "rich",
+   "luxury",
+   "bridal",
+   "deep",
+   "folds",
+   "real"
+  ],
+  "name": "Red velvet folds",
+  "file": "red_velvet_folds.jpg",
+  "light": [
+   0.55,
+   0.8
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.52,
+   0.84
+  ],
+  "cast": true,
+  "top": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "dark_wood_table",
+  "group": "concept",
+  "tags": [
+   "wood",
+   "wooden",
+   "table",
+   "brown",
+   "dark",
+   "walnut",
+   "rustic",
+   "natural",
+   "plank",
+   "real"
+  ],
+  "name": "Dark wooden table",
+  "file": "dark_wood_table.jpg",
+  "light": [
+   0.55,
+   0.8
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.56,
+   0.82
+  ],
+  "cast": true,
+  "top": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "rakhi_thali",
+  "group": "concept",
+  "tags": [
+   "rakhi",
+   "raksha",
+   "bandhan",
+   "festive",
+   "festival",
+   "thali",
+   "kumkum",
+   "rice",
+   "roli",
+   "red",
+   "gold",
+   "brass",
+   "indian",
+   "real",
+   "rakshabandhan"
+  ],
+  "name": "Raksha Bandhan thali",
+  "file": "rakhi_thali.jpg",
+  "light": [
+   0.45,
+   0.85
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.55,
+   0.78
+  ],
+  "cast": true,
+  "top": [
+   0,
+   0.66
+  ]
+ },
+ {
+  "id": "wedding_mandap_flowers",
+  "group": "concept",
+  "tags": [
+   "wedding",
+   "shaadi",
+   "flowers",
+   "flower",
+   "marigold",
+   "roses",
+   "jasmine",
+   "garland",
+   "mandap",
+   "red",
+   "ivory",
+   "festive",
+   "real",
+   "bridal"
+  ],
+  "name": "Wedding flowers",
+  "file": "wedding_mandap_flowers.jpg",
+  "light": [
+   0.45,
+   0.85
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.62,
+   0.78
+  ],
   "cast": true
+ },
+ {
+  "id": "travertine_slab",
+  "group": "concept",
+  "tags": [
+   "travertine",
+   "beige",
+   "stone",
+   "cream",
+   "slab",
+   "minimal",
+   "modern",
+   "neutral",
+   "podium",
+   "natural",
+   "real"
+  ],
+  "name": "Beige stone, window light",
+  "file": "travertine_slab.jpg",
+  "light": [
+   0.5,
+   0.8
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.52,
+   0.56,
+   0.82
+  ],
+  "cast": true,
+  "top": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "lavender_linen",
+  "group": "concept",
+  "tags": [
+   "lavender",
+   "lilac",
+   "purple",
+   "violet",
+   "flowers",
+   "flower",
+   "linen",
+   "soft",
+   "spring",
+   "pastel",
+   "real"
+  ],
+  "name": "Lavender on lilac linen",
+  "file": "lavender_linen.jpg",
+  "light": [
+   0.5,
+   0.8
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.42,
+   0.6,
+   0.72
+  ],
+  "cast": true,
+  "top": [
+   0,
+   0.68
+  ]
+ },
+ {
+  "id": "holi_colours",
+  "group": "concept",
+  "tags": [
+   "holi",
+   "colours",
+   "colors",
+   "gulal",
+   "powder",
+   "festive",
+   "festival",
+   "pink",
+   "yellow",
+   "indian",
+   "spring",
+   "real"
+  ],
+  "name": "Holi colours",
+  "file": "holi_colours.jpg",
+  "light": [
+   0.45,
+   0.85
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.52,
+   0.74
+  ],
+  "cast": true,
+  "top": [
+   0,
+   0.68
+  ]
+ },
+ {
+  "id": "karwa_chauth_thali",
+  "group": "concept",
+  "tags": [
+   "karwa",
+   "karva",
+   "chauth",
+   "thali",
+   "sieve",
+   "red",
+   "kumkum",
+   "festive",
+   "festival",
+   "diya",
+   "brass",
+   "bridal",
+   "indian",
+   "real"
+  ],
+  "name": "Karwa Chauth lamp and sieve",
+  "file": "karwa_chauth_thali.jpg",
+  "light": [
+   0.45,
+   0.8
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.56,
+   0.76
+  ],
+  "cast": true
+ },
+ {
+  "id": "ivory_lace",
+  "group": "concept",
+  "tags": [
+   "lace",
+   "tulle",
+   "net",
+   "fabric",
+   "ivory",
+   "white",
+   "bridal",
+   "wedding",
+   "christian",
+   "delicate",
+   "romantic",
+   "soft",
+   "real"
+  ],
+  "name": "Ivory lace and tulle",
+  "file": "ivory_lace.jpg",
+  "light": [
+   0.4,
+   0.85
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.52,
+   0.62,
+   0.68
+  ],
+  "cast": true
+ },
+ {
+  "id": "jute_cotton",
+  "group": "concept",
+  "tags": [
+   "jute",
+   "burlap",
+   "sack",
+   "rustic",
+   "natural",
+   "handmade",
+   "village",
+   "tribal",
+   "brown",
+   "earthy",
+   "handloom",
+   "real"
+  ],
+  "name": "Natural jute cloth",
+  "file": "jute_cotton.jpg",
+  "light": [
+   0.55,
+   0.8
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.48,
+   0.6,
+   0.78
+  ],
+  "cast": true,
+  "top": [
+   0,
+   0.8
+  ]
+ },
+ {
+  "id": "autumn_leaves",
+  "group": "concept",
+  "tags": [
+   "autumn",
+   "fall",
+   "leaves",
+   "leaf",
+   "orange",
+   "rust",
+   "brown",
+   "warm",
+   "maple",
+   "season",
+   "real"
+  ],
+  "name": "Autumn leaves",
+  "file": "autumn_leaves.jpg",
+  "light": [
+   0.5,
+   0.85
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.52,
+   0.76
+  ],
+  "cast": true,
+  "top": [
+   0,
+   0.64
+  ]
+ },
+ {
+  "id": "tulips_pastel",
+  "group": "concept",
+  "tags": [
+   "tulip",
+   "tulips",
+   "pink",
+   "flowers",
+   "flower",
+   "pastel",
+   "spring",
+   "mothers",
+   "mother",
+   "day",
+   "soft",
+   "fresh",
+   "cute",
+   "real"
+  ],
+  "name": "Pink tulips on pastel paper",
+  "file": "tulips_pastel.jpg",
+  "light": [
+   0.5,
+   0.85
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.4,
+   0.52,
+   0.66
+  ],
+  "cast": true,
+  "top": [
+   0,
+   0.72
+  ]
+ },
+ {
+  "id": "coffee_beans_linen",
+  "group": "concept",
+  "tags": [
+   "coffee",
+   "beans",
+   "cafe",
+   "brown",
+   "warm",
+   "morning",
+   "chocolate",
+   "linen",
+   "real"
+  ],
+  "name": "Coffee beans on brown linen",
+  "file": "coffee_beans_linen.jpg",
+  "light": [
+   0.5,
+   0.8
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.52,
+   0.78
+  ],
+  "cast": true,
+  "top": [
+   0,
+   0.82
+  ]
+ },
+ {
+  "id": "sea_shells_sand",
+  "group": "concept",
+  "tags": [
+   "shells",
+   "shell",
+   "seashell",
+   "seashells",
+   "sea",
+   "beach",
+   "pearls",
+   "pearl",
+   "coastal",
+   "summer",
+   "cream",
+   "sand",
+   "white",
+   "real"
+  ],
+  "name": "Sea shells on pale cloth",
+  "file": "sea_shells_sand.jpg",
+  "light": [
+   0.5,
+   0.85
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.46,
+   0.58,
+   0.76
+  ],
+  "cast": true,
+  "top": [
+   0,
+   0.62
+  ]
+ },
+ {
+  "id": "old_letter_wax",
+  "group": "concept",
+  "tags": [
+   "letter",
+   "paper",
+   "vintage",
+   "antique",
+   "old",
+   "book",
+   "books",
+   "page",
+   "royal",
+   "heritage",
+   "wax",
+   "brown",
+   "cream",
+   "love",
+   "real"
+  ],
+  "name": "Old paper and dried rose",
+  "file": "old_letter_wax.jpg",
+  "light": [
+   0.45,
+   0.85
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.47,
+   0.54,
+   0.64
+  ],
+  "cast": true
+ },
+ {
+  "id": "sky_clouds",
+  "group": "concept",
+  "tags": [
+   "sky",
+   "cloud",
+   "clouds",
+   "heaven",
+   "dreamy",
+   "air",
+   "airy",
+   "blue",
+   "white",
+   "light",
+   "pastel",
+   "floating",
+   "real"
+  ],
+  "name": "Blue sky and soft clouds",
+  "file": "sky_clouds.jpg",
+  "light": [
+   0.5,
+   0.8
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.42,
+   0.74
+  ],
+  "cast": false,
+  "air": true,
+  "top": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "crystal_white",
+  "group": "concept",
+  "tags": [
+   "crystal",
+   "crystals",
+   "quartz",
+   "geode",
+   "gem",
+   "gemstone",
+   "diamond",
+   "ice",
+   "white",
+   "clean",
+   "luxury",
+   "sparkle",
+   "real"
+  ],
+  "name": "Clear crystals on white stone",
+  "file": "crystal_white.jpg",
+  "light": [
+   0.5,
+   0.9
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.47,
+   0.54,
+   0.66
+  ],
+  "cast": true,
+  "top": [
+   0.02,
+   0.64
+  ]
+ },
+ {
+  "id": "spices_brass",
+  "group": "concept",
+  "tags": [
+   "spices",
+   "spice",
+   "saffron",
+   "turmeric",
+   "masala",
+   "kesar",
+   "haldi",
+   "chilli",
+   "rustic",
+   "indian",
+   "traditional",
+   "brass",
+   "brown",
+   "wood",
+   "real"
+  ],
+  "name": "Indian spices in brass bowls",
+  "file": "spices_brass.jpg",
+  "light": [
+   0.5,
+   0.8
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.48,
+   0.58,
+   0.74
+  ],
+  "cast": true,
+  "top": [
+   0,
+   0.58
+  ]
+ },
+ {
+  "id": "grey_concrete",
+  "group": "concept",
+  "tags": [
+   "concrete",
+   "cement",
+   "grey",
+   "gray",
+   "industrial",
+   "modern",
+   "minimal",
+   "terrazzo",
+   "wall",
+   "plain",
+   "podium",
+   "men",
+   "mens",
+   "real"
+  ],
+  "name": "Grey concrete, soft shadow",
+  "file": "grey_concrete.jpg",
+  "light": [
+   0.5,
+   0.8
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.5,
+   0.8
+  ],
+  "cast": true,
+  "top": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "gold_lights",
+  "group": "concept",
+  "tags": [
+   "bokeh",
+   "glitter",
+   "gold",
+   "golden",
+   "lights",
+   "sparkle",
+   "glow",
+   "party",
+   "night",
+   "celebration",
+   "new",
+   "year",
+   "luxury",
+   "warm",
+   "real"
+  ],
+  "name": "Golden evening lights",
+  "file": "gold_lights.jpg",
+  "light": [
+   0.3,
+   0.9
+  ],
+  "depth": 0.9,
+  "shade": 1.15,
+  "spot": [
+   0.5,
+   0.66,
+   0.74
+  ],
+  "cast": true
+ },
+ {
+  "id": "gujarati_panetar_haveli",
+  "group": "model",
+  "tags": [
+   "gujarati",
+   "gujarat",
+   "panetar",
+   "bandhani",
+   "kathiawadi",
+   "bride",
+   "bridal",
+   "wedding",
+   "lagna",
+   "haveli",
+   "red",
+   "white",
+   "saree",
+   "traditional",
+   "front",
+   "necklace",
+   "neck",
+   "earrings",
+   "tika",
+   "nath",
+   "real"
+  ],
+  "name": "Gujarati bride in white and red panetar",
+  "file": "gujarati_panetar_haveli.jpg",
+  "neck": [
+   [
+    0.3701,
+    0.5922
+   ],
+   [
+    0.6816,
+    0.5922
+   ]
+  ],
+  "ears": [
+   [
+    0.3203,
+    0.4039
+   ],
+   [
+    0.708,
+    0.4023
+   ]
+  ],
+  "tika": [
+   0.505,
+   0.2416
+  ],
+  "face": 0.407,
+  "nose": [
+   [
+    0.4499,
+    0.3963
+   ],
+   [
+    0.5683,
+    0.3949
+   ]
+  ],
+  "hair": [
+   [
+    0.2963,
+    0.3057
+   ],
+   [
+    0.727,
+    0.3006
+   ]
+  ],
+  "light": [
+   0.45,
+   0.9
+  ],
+  "depth": 0.55,
+  "shade": 0.85,
+  "shoulder": [
+   [
+    0.3271,
+    0.6086
+   ],
+   [
+    0.7207,
+    0.6055
+   ]
+  ],
+  "pierced": [
+   [
+    [
+     0.4678,
+     0.3969
+    ],
+    [
+     0.4785,
+     0.4086
+    ]
+   ],
+   [
+    [
+     0.5527,
+     0.3953
+    ],
+    [
+     0.541,
+     0.407
+    ]
+   ]
+  ],
+  "mask": "gujarati_panetar_haveli.mask.png",
+  "slope": [
+   [
+    0.0,
+    0.004,
+    0.025,
+    0.05,
+    0.085
+   ],
+   [
+    0.0,
+    0.008,
+    0.025,
+    0.047,
+    0.078
+   ]
+  ],
+  "outline": [
+   [
+    [
+     0.291,
+     0.6266
+    ],
+    [
+     0.3174,
+     0.6164
+    ],
+    [
+     0.3438,
+     0.6062
+    ],
+    [
+     0.3633,
+     0.5961
+    ],
+    [
+     0.3789,
+     0.5859
+    ],
+    [
+     0.3867,
+     0.5766
+    ],
+    [
+     0.3896,
+     0.5641
+    ],
+    [
+     0.3906,
+     0.5469
+    ],
+    [
+     0.3906,
+     0.5234
+    ],
+    [
+     0.3887,
+     0.5039
+    ]
+   ],
+   [
+    [
+     0.7812,
+     0.6336
+    ],
+    [
+     0.7471,
+     0.6195
+    ],
+    [
+     0.7158,
+     0.6062
+    ],
+    [
+     0.6934,
+     0.5977
+    ],
+    [
+     0.6748,
+     0.5883
+    ],
+    [
+     0.6592,
+     0.5758
+    ],
+    [
+     0.6494,
+     0.5602
+    ],
+    [
+     0.6455,
+     0.543
+    ],
+    [
+     0.6445,
+     0.5195
+    ],
+    [
+     0.6445,
+     0.5
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "goan_bride_white_gown",
+  "group": "model",
+  "tags": [
+   "christian",
+   "catholic",
+   "goa",
+   "goan",
+   "church",
+   "gown",
+   "white",
+   "ivory",
+   "veil",
+   "bride",
+   "bridal",
+   "wedding",
+   "modern",
+   "western",
+   "front",
+   "necklace",
+   "neck",
+   "earrings",
+   "diamond",
+   "pearl",
+   "real",
+   "dress"
+  ],
+  "name": "Christian bride in ivory gown, Goa church",
+  "file": "goan_bride_white_gown.jpg",
+  "neck": [
+   [
+    0.3857,
+    0.6273
+   ],
+   [
+    0.666,
+    0.6273
+   ]
+  ],
+  "ears": [
+   [
+    0.3467,
+    0.4492
+   ],
+   [
+    0.6875,
+    0.4492
+   ]
+  ],
+  "tika": [
+   0.5082,
+   0.2972
+  ],
+  "face": 0.36,
+  "nose": [
+   [
+    0.4579,
+    0.4312
+   ],
+   [
+    0.5644,
+    0.4298
+   ]
+  ],
+  "hair": [
+   [
+    0.3255,
+    0.3589
+   ],
+   [
+    0.7048,
+    0.3539
+   ]
+  ],
+  "light": [
+   0.45,
+   0.9
+  ],
+  "depth": 0.55,
+  "shade": 0.85,
+  "shoulder": [
+   [
+    0.3301,
+    0.65
+   ],
+   [
+    0.7197,
+    0.6445
+   ]
+  ],
+  "pierced": [
+   [
+    [
+     0.4717,
+     0.4281
+    ],
+    [
+     0.4834,
+     0.4398
+    ]
+   ],
+   [
+    [
+     0.5479,
+     0.4297
+    ],
+    [
+     0.5361,
+     0.4391
+    ]
+   ]
+  ],
+  "mask": "goan_bride_white_gown.mask.png",
+  "slope": [
+   [
+    0.0,
+    0.006,
+    0.023,
+    0.04,
+    0.062
+   ],
+   [
+    0.0,
+    0.005,
+    0.022,
+    0.04,
+    0.062
+   ]
+  ],
+  "outline": [
+   [
+    [
+     0.293,
+     0.6664
+    ],
+    [
+     0.3271,
+     0.6547
+    ],
+    [
+     0.3594,
+     0.6422
+    ],
+    [
+     0.3789,
+     0.6344
+    ],
+    [
+     0.3887,
+     0.6281
+    ],
+    [
+     0.3984,
+     0.6156
+    ],
+    [
+     0.4053,
+     0.6
+    ],
+    [
+     0.4082,
+     0.5781
+    ],
+    [
+     0.4082,
+     0.5547
+    ]
+   ],
+   [
+    [
+     0.7812,
+     0.668
+    ],
+    [
+     0.7324,
+     0.6531
+    ],
+    [
+     0.6982,
+     0.6398
+    ],
+    [
+     0.6787,
+     0.632
+    ],
+    [
+     0.666,
+     0.6258
+    ],
+    [
+     0.6523,
+     0.6133
+    ],
+    [
+     0.6426,
+     0.5961
+    ],
+    [
+     0.6377,
+     0.5781
+    ],
+    [
+     0.6367,
+     0.5563
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "kashmiri_bride_walnut",
+  "group": "model",
+  "tags": [
+   "kashmiri",
+   "kashmir",
+   "pheran",
+   "tilla",
+   "srinagar",
+   "himalayan",
+   "bride",
+   "bridal",
+   "wedding",
+   "maroon",
+   "velvet",
+   "winter",
+   "fairskin",
+   "northindian",
+   "traditional",
+   "front",
+   "necklace",
+   "neck",
+   "earrings",
+   "real"
+  ],
+  "name": "Kashmiri bride, walnut wood and snow light",
+  "file": "kashmiri_bride_walnut.jpg",
+  "neck": [
+   [
+    0.3652,
+    0.675
+   ],
+   [
+    0.7041,
+    0.675
+   ]
+  ],
+  "ears": [
+   [
+    0.3079,
+    0.4656
+   ],
+   [
+    0.7285,
+    0.4625
+   ]
+  ],
+  "tika": [
+   0.4989,
+   0.27
+  ],
+  "face": 0.4627,
+  "nose": [
+   [
+    0.4484,
+    0.4581
+   ],
+   [
+    0.5642,
+    0.4567
+   ]
+  ],
+  "hair": [
+   [
+    0.2653,
+    0.3406
+   ],
+   [
+    0.7585,
+    0.3328
+   ]
+  ],
+  "light": [
+   0.45,
+   0.9
+  ],
+  "depth": 0.55,
+  "shade": 0.85,
+  "shoulder": [
+   [
+    0.3076,
+    0.7016
+   ],
+   [
+    0.7471,
+    0.6906
+   ]
+  ],
+  "pierced": [
+   [
+    [
+     0.4609,
+     0.4586
+    ],
+    [
+     0.4727,
+     0.4656
+    ]
+   ],
+   [
+    [
+     0.543,
+     0.4594
+    ],
+    [
+     0.5312,
+     0.4656
+    ]
+   ]
+  ],
+  "mask": "kashmiri_bride_walnut.mask.png",
+  "slope": [
+   [
+    0.0,
+    0.009,
+    0.033,
+    0.058,
+    0.092
+   ],
+   [
+    0.0,
+    0.01,
+    0.032,
+    0.062,
+    0.116
+   ]
+  ],
+  "outline": [
+   [
+    [
+     0.2588,
+     0.7297
+    ],
+    [
+     0.2881,
+     0.7148
+    ],
+    [
+     0.3174,
+     0.7016
+    ],
+    [
+     0.3447,
+     0.6867
+    ],
+    [
+     0.3613,
+     0.6766
+    ],
+    [
+     0.373,
+     0.6656
+    ],
+    [
+     0.3818,
+     0.6508
+    ],
+    [
+     0.3848,
+     0.6328
+    ],
+    [
+     0.3848,
+     0.6094
+    ],
+    [
+     0.3838,
+     0.5859
+    ]
+   ],
+   [
+    [
+     0.8008,
+     0.7172
+    ],
+    [
+     0.7715,
+     0.7055
+    ],
+    [
+     0.7471,
+     0.6945
+    ],
+    [
+     0.7246,
+     0.6836
+    ],
+    [
+     0.707,
+     0.6742
+    ],
+    [
+     0.6943,
+     0.6625
+    ],
+    [
+     0.6836,
+     0.6469
+    ],
+    [
+     0.6758,
+     0.6289
+    ],
+    [
+     0.6709,
+     0.6094
+    ],
+    [
+     0.6699,
+     0.5898
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "odia_bride_sambalpuri",
+  "group": "model",
+  "tags": [
+   "odia",
+   "oriya",
+   "odisha",
+   "orissa",
+   "sambalpuri",
+   "ikat",
+   "puri",
+   "konark",
+   "bride",
+   "bridal",
+   "wedding",
+   "red",
+   "saree",
+   "temple",
+   "traditional",
+   "duskyskin",
+   "front",
+   "necklace",
+   "neck",
+   "earrings",
+   "tika",
+   "nath",
+   "real"
+  ],
+  "name": "Odia bride in Sambalpuri silk",
+  "file": "odia_bride_sambalpuri.jpg",
+  "neck": [
+   [
+    0.3799,
+    0.5828
+   ],
+   [
+    0.6787,
+    0.5836
+   ]
+  ],
+  "ears": [
+   [
+    0.3252,
+    0.393
+   ],
+   [
+    0.7119,
+    0.3883
+   ]
+  ],
+  "tika": [
+   0.5081,
+   0.2337
+  ],
+  "face": 0.3927,
+  "nose": [
+   [
+    0.4571,
+    0.3894
+   ],
+   [
+    0.5712,
+    0.3865
+   ]
+  ],
+  "hair": [
+   [
+    0.3001,
+    0.2974
+   ],
+   [
+    0.733,
+    0.2882
+   ]
+  ],
+  "light": [
+   0.45,
+   0.9
+  ],
+  "depth": 0.55,
+  "shade": 0.85,
+  "shoulder": [
+   [
+    0.3271,
+    0.5984
+   ],
+   [
+    0.7246,
+    0.5984
+   ]
+  ],
+  "pierced": [
+   [
+    [
+     0.4727,
+     0.3891
+    ],
+    [
+     0.4834,
+     0.3969
+    ]
+   ],
+   [
+    [
+     0.5527,
+     0.3883
+    ],
+    [
+     0.541,
+     0.3953
+    ]
+   ]
+  ],
+  "mask": "odia_bride_sambalpuri.mask.png",
+  "slope": [
+   [
+    0.0,
+    0.008,
+    0.026,
+    0.041,
+    0.063
+   ],
+   [
+    0.0,
+    0.001,
+    0.019,
+    0.039,
+    0.079
+   ]
+  ],
+  "outline": [
+   [
+    [
+     0.2686,
+     0.6242
+    ],
+    [
+     0.2969,
+     0.6133
+    ],
+    [
+     0.3271,
+     0.6016
+    ],
+    [
+     0.3535,
+     0.5906
+    ],
+    [
+     0.376,
+     0.5828
+    ],
+    [
+     0.3867,
+     0.5758
+    ],
+    [
+     0.3926,
+     0.5641
+    ],
+    [
+     0.3945,
+     0.5469
+    ],
+    [
+     0.3945,
+     0.5273
+    ]
+   ],
+   [
+    [
+     0.7812,
+     0.625
+    ],
+    [
+     0.7383,
+     0.6086
+    ],
+    [
+     0.7031,
+     0.5953
+    ],
+    [
+     0.6836,
+     0.5867
+    ],
+    [
+     0.6719,
+     0.5773
+    ],
+    [
+     0.6621,
+     0.5641
+    ],
+    [
+     0.6562,
+     0.5492
+    ],
+    [
+     0.6543,
+     0.5312
+    ],
+    [
+     0.6533,
+     0.5117
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pahadi_bride_hills",
+  "group": "model",
+  "tags": [
+   "pahadi",
+   "garhwali",
+   "kumaoni",
+   "uttarakhand",
+   "himachali",
+   "himachal",
+   "himalayan",
+   "hills",
+   "mountains",
+   "village",
+   "pichora",
+   "older",
+   "mature",
+   "mother",
+   "yellow",
+   "red",
+   "traditional",
+   "festive",
+   "front",
+   "necklace",
+   "neck",
+   "earrings",
+   "nath",
+   "tika",
+   "real"
+  ],
+  "name": "Pahadi woman, Himalayan village",
+  "file": "pahadi_bride_hills.jpg",
+  "neck": [
+   [
+    0.377,
+    0.6188
+   ],
+   [
+    0.6992,
+    0.6148
+   ]
+  ],
+  "ears": [
+   [
+    0.3115,
+    0.4164
+   ],
+   [
+    0.7412,
+    0.4148
+   ]
+  ],
+  "tika": [
+   0.5365,
+   0.2286
+  ],
+  "face": 0.4513,
+  "nose": [
+   [
+    0.475,
+    0.4022
+   ],
+   [
+    0.606,
+    0.4007
+   ]
+  ],
+  "hair": [
+   [
+    0.2926,
+    0.3032
+   ],
+   [
+    0.7707,
+    0.2978
+   ]
+  ],
+  "light": [
+   0.45,
+   0.9
+  ],
+  "depth": 0.55,
+  "shade": 0.85,
+  "shoulder": [
+   [
+    0.3271,
+    0.6391
+   ],
+   [
+    0.7471,
+    0.6266
+   ]
+  ],
+  "pierced": [
+   [
+    [
+     0.4912,
+     0.4008
+    ],
+    [
+     0.502,
+     0.4102
+    ]
+   ],
+   [
+    [
+     0.5889,
+     0.4
+    ],
+    [
+     0.5781,
+     0.4102
+    ]
+   ]
+  ],
+  "mask": "pahadi_bride_hills.mask.png",
+  "slope": [
+   [
+    0.0,
+    0.009,
+    0.028,
+    0.049,
+    0.105
+   ],
+   [
+    0.0,
+    0.005,
+    0.019,
+    0.033,
+    0.065
+   ]
+  ],
+  "outline": [
+   [
+    [
+     0.2861,
+     0.6586
+    ],
+    [
+     0.3105,
+     0.6492
+    ],
+    [
+     0.335,
+     0.6391
+    ],
+    [
+     0.3564,
+     0.6297
+    ],
+    [
+     0.373,
+     0.6219
+    ],
+    [
+     0.3838,
+     0.6102
+    ],
+    [
+     0.3887,
+     0.5953
+    ],
+    [
+     0.3887,
+     0.5781
+    ],
+    [
+     0.3867,
+     0.5586
+    ]
+   ],
+   [
+    [
+     0.8018,
+     0.65
+    ],
+    [
+     0.7666,
+     0.6375
+    ],
+    [
+     0.7324,
+     0.625
+    ],
+    [
+     0.7051,
+     0.6164
+    ],
+    [
+     0.6904,
+     0.6102
+    ],
+    [
+     0.6855,
+     0.5977
+    ],
+    [
+     0.6836,
+     0.582
+    ],
+    [
+     0.6836,
+     0.5641
+    ],
+    [
+     0.6836,
+     0.5469
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "gulf_arab_emerald_majlis",
+  "group": "model",
+  "tags": [
+   "arab",
+   "arabic",
+   "arabian",
+   "gulf",
+   "dubai",
+   "uae",
+   "abu",
+   "dhabi",
+   "saudi",
+   "qatar",
+   "kuwait",
+   "emirati",
+   "middle",
+   "east",
+   "eastern",
+   "khaleeji",
+   "muslim",
+   "bride",
+   "bridal",
+   "wedding",
+   "emerald",
+   "green",
+   "gold",
+   "kaftan",
+   "majlis",
+   "front",
+   "necklace",
+   "neck",
+   "earrings",
+   "tika",
+   "real",
+   "emirates",
+   "sheikh",
+   "sheikha"
+  ],
+  "name": "Gulf Arab bride, Dubai majlis",
+  "file": "gulf_arab_emerald_majlis.jpg",
+  "neck": [
+   [
+    0.3613,
+    0.5781
+   ],
+   [
+    0.6914,
+    0.575
+   ]
+  ],
+  "ears": [
+   [
+    0.3379,
+    0.3711
+   ],
+   [
+    0.6943,
+    0.3688
+   ]
+  ],
+  "tika": [
+   0.5107,
+   0.2266
+  ],
+  "face": 0.3812,
+  "nose": [
+   [
+    0.4663,
+    0.3797
+   ],
+   [
+    0.5684,
+    0.3771
+   ]
+  ],
+  "hair": [
+   [
+    0.3106,
+    0.2841
+   ],
+   [
+    0.72,
+    0.2764
+   ]
+  ],
+  "light": [
+   0.45,
+   0.9
+  ],
+  "depth": 0.55,
+  "shade": 0.85,
+  "shoulder": [
+   [
+    0.3223,
+    0.5875
+   ],
+   [
+    0.7305,
+    0.5828
+   ]
+  ],
+  "pierced": [
+   [
+    [
+     0.4766,
+     0.3805
+    ],
+    [
+     0.4883,
+     0.3891
+    ]
+   ],
+   [
+    [
+     0.5508,
+     0.3805
+    ],
+    [
+     0.54,
+     0.3883
+    ]
+   ]
+  ],
+  "mask": "gulf_arab_emerald_majlis.mask.png",
+  "slope": [
+   [
+    0.0,
+    0.0,
+    0.012,
+    0.038,
+    0.073
+   ],
+   [
+    0.0,
+    0.004,
+    0.015,
+    0.032,
+    0.062
+   ]
+  ],
+  "outline": [
+   [
+    [
+     0.2959,
+     0.6039
+    ],
+    [
+     0.3213,
+     0.5922
+    ],
+    [
+     0.3447,
+     0.5875
+    ],
+    [
+     0.3652,
+     0.575
+    ],
+    [
+     0.3828,
+     0.5609
+    ],
+    [
+     0.3936,
+     0.5461
+    ],
+    [
+     0.4014,
+     0.5281
+    ],
+    [
+     0.4023,
+     0.5117
+    ],
+    [
+     0.3994,
+     0.4828
+    ]
+   ],
+   [
+    [
+     0.7598,
+     0.6
+    ],
+    [
+     0.7354,
+     0.5867
+    ],
+    [
+     0.709,
+     0.5797
+    ],
+    [
+     0.6914,
+     0.575
+    ],
+    [
+     0.6709,
+     0.5609
+    ],
+    [
+     0.6553,
+     0.5422
+    ],
+    [
+     0.6455,
+     0.5242
+    ],
+    [
+     0.6406,
+     0.5031
+    ],
+    [
+     0.6396,
+     0.4789
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "curvy_teal_silk_home",
+  "group": "model",
+  "tags": [
+   "plussize",
+   "plussize",
+   "curvy",
+   "curvey",
+   "fuller",
+   "teal",
+   "blue",
+   "green",
+   "silk",
+   "saree",
+   "elegant",
+   "modern",
+   "home",
+   "front",
+   "necklace",
+   "neck",
+   "earrings",
+   "nath",
+   "tika",
+   "real"
+  ],
+  "name": "Plus-size woman in teal silk",
+  "file": "curvy_teal_silk_home.jpg",
+  "neck": [
+   [
+    0.376,
+    0.5492
+   ],
+   [
+    0.7129,
+    0.543
+   ]
+  ],
+  "ears": [
+   [
+    0.3301,
+    0.3906
+   ],
+   [
+    0.7412,
+    0.3859
+   ]
+  ],
+  "tika": [
+   0.5258,
+   0.2261
+  ],
+  "face": 0.4107,
+  "nose": [
+   [
+    0.4732,
+    0.3849
+   ],
+   [
+    0.5942,
+    0.382
+   ]
+  ],
+  "hair": [
+   [
+    0.3033,
+    0.2971
+   ],
+   [
+    0.7651,
+    0.2873
+   ]
+  ],
+  "light": [
+   0.45,
+   0.9
+  ],
+  "depth": 0.55,
+  "shade": 0.85,
+  "shoulder": [
+   [
+    0.3271,
+    0.5625
+   ],
+   [
+    0.7617,
+    0.557
+   ]
+  ],
+  "pierced": [
+   [
+    [
+     0.4805,
+     0.3859
+    ],
+    [
+     0.4912,
+     0.3945
+    ]
+   ],
+   [
+    [
+     0.5781,
+     0.3859
+    ],
+    [
+     0.5664,
+     0.3937
+    ]
+   ]
+  ],
+  "mask": "curvy_teal_silk_home.mask.png",
+  "slope": [
+   [
+    0.0,
+    0.005,
+    0.019,
+    0.034,
+    0.085
+   ],
+   [
+    0.0,
+    0.007,
+    0.022,
+    0.037,
+    0.055
+   ]
+  ],
+  "outline": [
+   [
+    [
+     0.2539,
+     0.5906
+    ],
+    [
+     0.2764,
+     0.582
+    ],
+    [
+     0.3271,
+     0.5656
+    ],
+    [
+     0.3633,
+     0.5539
+    ],
+    [
+     0.3789,
+     0.5484
+    ],
+    [
+     0.3867,
+     0.5406
+    ],
+    [
+     0.3887,
+     0.5281
+    ],
+    [
+     0.3887,
+     0.5164
+    ],
+    [
+     0.3877,
+     0.4961
+    ]
+   ],
+   [
+    [
+     0.8301,
+     0.5836
+    ],
+    [
+     0.7852,
+     0.5695
+    ],
+    [
+     0.7383,
+     0.5516
+    ],
+    [
+     0.7129,
+     0.543
+    ],
+    [
+     0.7002,
+     0.5375
+    ],
+    [
+     0.6963,
+     0.5289
+    ],
+    [
+     0.6953,
+     0.5172
+    ],
+    [
+     0.6953,
+     0.5039
+    ],
+    [
+     0.6943,
+     0.4836
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "european_navy_gallery",
+  "group": "model",
+  "tags": [
+   "foreign",
+   "foreigner",
+   "european",
+   "western",
+   "international",
+   "caucasian",
+   "american",
+   "usa",
+   "uk",
+   "export",
+   "blonde",
+   "blond",
+   "gori",
+   "videshi",
+   "angrez",
+   "modern",
+   "navy",
+   "blue",
+   "dress",
+   "minimal",
+   "fairskin",
+   "front",
+   "necklace",
+   "neck",
+   "earrings",
+   "diamond",
+   "silver",
+   "real"
+  ],
+  "name": "European model, export jewellery",
+  "file": "european_navy_gallery.jpg",
+  "neck": [
+   [
+    0.3545,
+    0.6633
+   ],
+   [
+    0.7188,
+    0.6602
+   ]
+  ],
+  "ears": [
+   [
+    0.3125,
+    0.4109
+   ],
+   [
+    0.7256,
+    0.4078
+   ]
+  ],
+  "tika": [
+   0.5068,
+   0.2498
+  ],
+  "face": 0.4429,
+  "nose": [
+   [
+    0.4554,
+    0.428
+   ],
+   [
+    0.5741,
+    0.426
+   ]
+  ],
+  "hair": [
+   [
+    0.2754,
+    0.3121
+   ],
+   [
+    0.7558,
+    0.3055
+   ]
+  ],
+  "light": [
+   0.45,
+   0.9
+  ],
+  "depth": 0.55,
+  "shade": 0.85,
+  "shoulder": [
+   [
+    0.3105,
+    0.6875
+   ],
+   [
+    0.7588,
+    0.6742
+   ]
+  ],
+  "pierced": [
+   [
+    [
+     0.4727,
+     0.4289
+    ],
+    [
+     0.4854,
+     0.4375
+    ]
+   ],
+   [
+    [
+     0.5547,
+     0.4289
+    ],
+    [
+     0.542,
+     0.4367
+    ]
+   ]
+  ],
+  "mask": "european_navy_gallery.mask.png",
+  "slope": [
+   [
+    0.0,
+    0.014,
+    0.042,
+    0.077,
+    0.139
+   ],
+   [
+    0.0,
+    0.007,
+    0.028,
+    0.049,
+    0.086
+   ]
+  ],
+  "outline": [
+   [
+    [
+     0.2656,
+     0.7125
+    ],
+    [
+     0.2969,
+     0.6977
+    ],
+    [
+     0.333,
+     0.6789
+    ],
+    [
+     0.3555,
+     0.6625
+    ],
+    [
+     0.3691,
+     0.6461
+    ],
+    [
+     0.3779,
+     0.6281
+    ],
+    [
+     0.3828,
+     0.6055
+    ],
+    [
+     0.3838,
+     0.5805
+    ],
+    [
+     0.3818,
+     0.5516
+    ]
+   ],
+   [
+    [
+     0.8203,
+     0.7039
+    ],
+    [
+     0.79,
+     0.6914
+    ],
+    [
+     0.7383,
+     0.6695
+    ],
+    [
+     0.708,
+     0.6547
+    ],
+    [
+     0.6924,
+     0.6398
+    ],
+    [
+     0.6816,
+     0.6219
+    ],
+    [
+     0.6719,
+     0.5969
+    ],
+    [
+     0.668,
+     0.5727
+    ],
+    [
+     0.667,
+     0.5391
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "punjabi_bride_blush",
+  "group": "model",
+  "tags": [
+   "punjabi",
+   "punjab",
+   "sikh",
+   "sardarni",
+   "anand",
+   "karaj",
+   "amritsar",
+   "bride",
+   "bridal",
+   "wedding",
+   "dulhan",
+   "pink",
+   "blush",
+   "lehenga",
+   "dupatta",
+   "marble",
+   "front",
+   "necklace",
+   "neck",
+   "earrings",
+   "tika",
+   "nath",
+   "real",
+   "fairskin"
+  ],
+  "name": "Punjabi bride in blush pink",
+  "file": "punjabi_bride_blush.jpg",
+  "neck": [
+   [
+    0.3574,
+    0.6586
+   ],
+   [
+    0.6992,
+    0.6461
+   ]
+  ],
+  "ears": [
+   [
+    0.3174,
+    0.4398
+   ],
+   [
+    0.7158,
+    0.4359
+   ]
+  ],
+  "tika": [
+   0.5035,
+   0.2714
+  ],
+  "face": 0.4397,
+  "nose": [
+   [
+    0.4503,
+    0.4393
+   ],
+   [
+    0.5726,
+    0.4365
+   ]
+  ],
+  "hair": [
+   [
+    0.2887,
+    0.3363
+   ],
+   [
+    0.742,
+    0.328
+   ]
+  ],
+  "light": [
+   0.45,
+   0.9
+  ],
+  "depth": 0.55,
+  "shade": 0.85,
+  "shoulder": [
+   [
+    0.3125,
+    0.6797
+   ],
+   [
+    0.7441,
+    0.6695
+   ]
+  ],
+  "pierced": [
+   [
+    [
+     0.4668,
+     0.4398
+    ],
+    [
+     0.4805,
+     0.4516
+    ]
+   ],
+   [
+    [
+     0.5469,
+     0.4383
+    ],
+    [
+     0.5352,
+     0.4508
+    ]
+   ]
+  ],
+  "mask": "punjabi_bride_blush.mask.png",
+  "slope": [
+   [
+    0.0,
+    0.021,
+    0.042,
+    0.062,
+    0.088
+   ],
+   [
+    0.001,
+    0.021,
+    0.045,
+    0.069,
+    0.096
+   ]
+  ],
+  "outline": [
+   [
+    [
+     0.2295,
+     0.7125
+    ],
+    [
+     0.2588,
+     0.7031
+    ],
+    [
+     0.293,
+     0.6891
+    ],
+    [
+     0.3174,
+     0.6773
+    ],
+    [
+     0.3418,
+     0.6656
+    ],
+    [
+     0.3662,
+     0.6547
+    ],
+    [
+     0.3789,
+     0.6445
+    ],
+    [
+     0.3867,
+     0.6289
+    ],
+    [
+     0.3896,
+     0.6133
+    ],
+    [
+     0.3916,
+     0.582
+    ]
+   ],
+   [
+    [
+     0.8086,
+     0.6945
+    ],
+    [
+     0.791,
+     0.6883
+    ],
+    [
+     0.7617,
+     0.6766
+    ],
+    [
+     0.7324,
+     0.6641
+    ],
+    [
+     0.708,
+     0.6508
+    ],
+    [
+     0.6865,
+     0.6391
+    ],
+    [
+     0.6738,
+     0.6273
+    ],
+    [
+     0.6621,
+     0.6055
+    ],
+    [
+     0.6553,
+     0.582
+    ]
+   ]
+  ]
  }
 ]

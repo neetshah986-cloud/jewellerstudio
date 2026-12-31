@@ -47,3 +47,7 @@
 @media(min-width:901px){.jst{transition:height .25s}body:not(.jst-on) .jst{height:clamp(480px,calc(100svh - 318px),760px)}}
 @media(max-width:640px){body:not(.jst-on) .jst-hero .lead{font-size:.92rem;line-height:1.5}body:not(.jst-on) .jst{height:auto;min-height:0}}
 @media(min-width:901px) and (max-height:840px){body:not(.jst-on) .jst-drop{min-height:0;padding:14px 20px}body:not(.jst-on) .jst-drop .btn{min-height:42px;margin-top:10px}}
+.it>.soon{margin:14px 0 8px;font-size:.88rem;color:var(--muted)}
+@media(hover:none){.shot .bar button,.next button,.jst-opts button{min-height:42px}.chip button{width:32px;height:32px;top:-9px;right:-9px;font-size:17px}.jst input[type=range],#editor input[type=range]{height:34px;margin:0}.jst input[type=checkbox],#editor input[type=checkbox]{width:26px;height:26px}}
+@media(max-width:640px) and (hover:none){.shot .bar{position:static;padding:7px;background:#FFFDF8}.shot .bar button{flex:1;padding:0 6px;background:#F6EFE4;box-shadow:none}}
+@media(max-width:640px){.it{display:flex;flex-direction:column}.it>*{order:2}.it>.soon,.it>progress{order:1}.it>p:first-child{order:0}.it>.soon{margin:0 0 8px}}
