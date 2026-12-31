@@ -22,6 +22,7 @@ Notes: Service pages describe what we offer and how we work. Pricing and timelin
 - [Jewellery Price Calculator](https://jewellerstudio.com/tools/jewellery-price-calculator/): Metal value, making charges, GST and total for any jewellery
 - [Gold Price Calculator](https://jewellerstudio.com/tools/gold-price-calculator/): Gold jewellery price with purity (24K, 22K, 18K), wastage, making and GST
 - [Silver Price Calculator](https://jewellerstudio.com/tools/silver-price-calculator/): Silver price with purity (999, 925, 800), making charges and GST
+- [Jewellery Background Changer](https://jewellerstudio.com/tools/jewellery-background-changer/): Free tool: describe an idea and put your jewellery photo on velvet, marble, festive scenes or a model. Runs on your device
 - [Jewellery Festival Calendar 2027](https://jewellerstudio.com/tools/jewellery-festival-calendar/): Free 2027 India festival calendar for jewellers: Akshaya Tritiya, Dhanteras, Diwali, Pushya gold-buying days, gifting dates, wedding-season breaks and campaign start dates
 - [Gifting Budget Calculator](https://jewellerstudio.com/tools/gifting-budget-calculator/): Plan customer, wedding or staff gifts with packaging, GST, spares and a budget check
 - [Packaging Box Cost Estimator](https://jewellerstudio.com/tools/packaging-box-cost-estimator/): Estimate boxes, pouches and bags needed and their cost, with spares, minimum order and GST
