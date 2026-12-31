@@ -188,3 +188,10 @@
 .fc-panel{padding:18px}
 .fc-pc{padding:14px;gap:12px}.fc-pc .dt{flex-basis:56px;height:64px}
 }
+
+/* light-touch days: national, state, world, tithi */
+.fch.lite{background:none;padding:1px 4px;color:var(--muted);font-size:.68rem}
+.fch.lite b{font-weight:500}
+.fch.lite .sh{opacity:.7;width:7px;height:7px;margin-top:5px}
+.hol{margin-left:6px;font:600 .58rem/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#1F4469;background:#E6EEF6;border-radius:999px;padding:3px 6px;vertical-align:middle}
+@media(max-width:700px){.hol{display:none}.fc-d:has(.hol){box-shadow:inset 0 3px 0 #2D5A8C}.fch.lite{opacity:.8}}

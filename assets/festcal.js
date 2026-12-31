@@ -13,6 +13,7 @@
   var LAYER_LABEL = { a: 'Gold-buying days', f: 'Festivals', g: 'Gifting and shopping', e: 'Eclipse', m: 'Ekadashi, Purnima, Amavasya', n: 'National days', s: 'State days', w: 'World days' };
   var PICKS = { a: 1, f: 1, g: 1, e: 1 };
   var SERV = D.serv;
+  var LITE = { n: 1, s: 1, w: 1, m: 1 };
 
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -34,7 +35,7 @@
     return 0;
   }
 
-  var S = { m: 0, sel: null, layers: { a: 1, f: 1, g: 1, e: 1 }, reg: '', pf: 'all' };
+  var S = { m: 0, sel: null, layers: { a: 1, f: 1, g: 1, e: 1, n: 1, s: 1, w: 1 }, reg: '', pf: 'all' };
   var today = new Date(), todayIso = iso(today);
 
   /* ---------- region matching ---------- */
@@ -177,6 +178,7 @@
     for (i = 1; i <= nd; i++) {
       var d = Y + '-' + ('0' + (m + 1)).slice(-2) + '-' + ('0' + i).slice(-2), list = visOn(d), dow = (lead + i - 1) % 7;
       var cls = 'fc-d' + (dow === 0 ? ' sun' : '') + (d === todayIso ? ' today' : '') + (d === S.sel ? ' sel' : '');
+      var hol = list.some(function (e) { return e.g === 'G'; });
       var hasPeak = list.some(function (e) { return e.p === 1; }), hasGold = list.some(function (e) { return e.t === 'a'; });
       var quiet = list.some(function (e) { return e.q; });
       if (hasPeak) cls += ' peak'; else if (hasGold) cls += ' gold'; else if (quiet) cls += ' quiet';
@@ -184,11 +186,11 @@
       var chips = '', max = 3;
       for (k = 0; k < list.length && k < max; k++) {
         var e = list[k];
-        chips += '<span class="fch t-' + e.t + (e.p === 1 ? ' fpk' : '') + '"><i class="sh"></i><b>' + esc(short(e.n)) + '</b></span>';
+        chips += '<span class="fch t-' + e.t + (e.p === 1 ? ' fpk' : '') + (LITE[e.t] ? ' lite' : '') + '"><i class="sh"></i><b>' + esc(short(e.n)) + '</b></span>';
       }
       if (list.length > max) chips += '<span class="fmore">+' + (list.length - max) + ' more</span>';
       var lab = dlong(d) + (list.length ? ': ' + list.map(function (e) { return short(e.n); }).join(', ') : '');
-      h += '<button type="button" class="' + cls + '" data-d="' + d + '" aria-label="' + esc(lab) + '"' + (d === S.sel ? ' aria-pressed="true"' : '') + '><span class="n">' + i + '</span><span class="chs">' + chips + '</span></button>';
+      h += '<button type="button" class="' + cls + '" data-d="' + d + '" aria-label="' + esc(lab) + '"' + (d === S.sel ? ' aria-pressed="true"' : '') + '><span class="n">' + i + (hol ? '<small class="hol">Holiday</small>' : '') + '</span><span class="chs">' + chips + '</span></button>';
     }
     $('fc-grid').innerHTML = h;
     $('fc-mtitle').textContent = MON[m] + ' ' + Y;
@@ -326,6 +328,7 @@
       var b = ev.target.closest('.fc-l'); if (!b) return; var t = b.getAttribute('data-t');
       S.layers[t] = S.layers[t] ? 0 : 1; redraw();
     });
+    $('fc-p0').onclick = function () { S.layers = { a: 1, f: 1, g: 1, e: 1, n: 1, s: 1, w: 1 }; redraw(); };
     $('fc-p1').onclick = function () { S.layers = { a: 1, f: 1, g: 1, e: 1 }; redraw(); };
     $('fc-p2').onclick = function () { ORDER.forEach(function (t) { S.layers[t] = 1; }); redraw(); };
     $('fc-reg').onchange = function () {
