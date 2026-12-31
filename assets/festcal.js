@@ -281,31 +281,6 @@
   }
   function redraw() { renderLayers(); renderTabs(); renderGrid(); renderPanel(); }
 
-  function download(name, mime, text) {
-    var b = new Blob([text], { type: mime }), a = document.createElement('a');
-    a.href = URL.createObjectURL(b); a.download = name; document.body.appendChild(a); a.click();
-    setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(a.href); }, 500);
-  }
-  function icsEsc(s) { return String(s).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n'); }
-  function fold(l) { var o = []; while (l.length > 74) { o.push(l.slice(0, 74)); l = ' ' + l.slice(74); } o.push(l); return o.join('\r\n'); }
-  function makeIcs() {
-    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Jeweller Studio//Festival Calendar ' + Y + '//EN', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:Jewellery festival calendar ' + Y];
-    var stamp = '20261231T000000Z';
-    allVisible().forEach(function (e, i) {
-      var d = e.d.replace(/-/g, ''), nx = addDays(e.d, 1).replace(/-/g, '');
-      var desc = [TY[e.t], e.w ? 'Where: ' + e.w : '', e.o || ''].filter(Boolean).join('. ');
-      L.push('BEGIN:VEVENT', 'UID:' + d + '-' + i + '@jewellerstudio.com', 'DTSTAMP:' + stamp, 'DTSTART;VALUE=DATE:' + d, 'DTEND;VALUE=DATE:' + nx,
-        fold('SUMMARY:' + icsEsc(e.n)), fold('DESCRIPTION:' + icsEsc(desc)), 'TRANSP:TRANSPARENT', 'END:VEVENT');
-    });
-    L.push('END:VCALENDAR');
-    return L.join('\r\n');
-  }
-  function csvq(s) { s = String(s == null ? '' : s); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
-  function makeCsv() {
-    var rows = [['Date', 'Day', 'Event', 'Type', 'Where', 'Note']];
-    allVisible().forEach(function (e) { rows.push([e.d, WD[pd(e.d).getDay()], e.n, TY[e.t], e.w || 'All India', e.o || '']); });
-    return '\ufeff' + rows.map(function (r) { return r.map(csvq).join(','); }).join('\r\n');
-  }
   function track(n) { try { if (window.gtag) window.gtag('event', n); } catch (e) { } }
 
   /* ---------- search ---------- */
@@ -351,8 +326,6 @@
     $('fc-q').addEventListener('keydown', function (ev) { if (ev.key === 'Escape') { $('fc-sr').hidden = true; } });
     $('fc-sr').addEventListener('click', function (ev) { var b = ev.target.closest('button[data-d]'); if (!b) return; $('fc-sr').hidden = true; $('fc-q').value = ''; select(b.getAttribute('data-d'), true); });
     document.addEventListener('click', function (ev) { if (!ev.target.closest('.fc-f')) $('fc-sr').hidden = true; });
-    $('fc-ics').onclick = function () { download('jewellery-festival-calendar-' + Y + '.ics', 'text/calendar;charset=utf-8', makeIcs()); track('festival_calendar_ics'); };
-    $('fc-csv').onclick = function () { download('jewellery-festival-calendar-' + Y + '.csv', 'text/csv;charset=utf-8', makeCsv()); track('festival_calendar_csv'); };
     window.addEventListener('hashchange', function () {
       var x = location.hash.replace('#', '');
       if (/^\d{4}-\d{2}-\d{2}$/.test(x) && x !== S.sel && x.slice(0, 4) === String(Y)) { S.sel = x; S.m = +x.slice(5, 7) - 1; redraw(); }
