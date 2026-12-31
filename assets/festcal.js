@@ -230,24 +230,24 @@
       if (hidden && list.length) h += '<p class="hid">' + hidden + ' more hidden by your filters.</p>';
       if (hidden) h += '<button type="button" class="lnk" id="fc-showall">Show everything</button>';
       (ideasBy[S.sel] || []).forEach(function (x) { h += ideaCard(x); });
-      h += '<button type="button" class="lnk" id="fc-clear">Back to month highlights</button>';
+      h += '<button type="button" class="lnk" id="fc-clear">Back to month dates</button>';
       P.innerHTML = h;
       var sa = $('fc-showall'); if (sa) sa.onclick = function () { ORDER.forEach(function (t) { S.layers[t] = 1; }); S.reg = ''; $('fc-reg').value = ''; redraw(); };
       $('fc-clear').onclick = function () { S.sel = null; syncHash(); redraw(); };
     } else {
       var pre = Y + '-' + ('0' + (S.m + 1)).slice(-2);
-      var key = allVisible().filter(function (e) { return e.d.indexOf(pre) === 0 && (e.p === 1 || e.t === 'a' || e.t === 'g'); });
+      var key = allVisible().filter(function (e) { return e.d.indexOf(pre) === 0 && true; });
       var have = {}; key.forEach(function (e) { have[e.d] = 1; });
       var MAPT = { gold: 'a', gift: 'g', fest: 'f', season: 'f' };
       D.ideas.forEach(function (x) { if (x.d.indexOf(pre) === 0 && !have[x.d]) { have[x.d] = 1; key.push({ d: x.d, n: x.t, t: MAPT[x.c] }); } });
       key.sort(function (p, q) { return p.d < q.d ? -1 : (p.d > q.d ? 1 : 0); });
-      var seen = {}, h2 = '<p class="fpk-d">' + MON[S.m] + ' highlights</p>';
+      var seen = {}, h2 = '<p class="fpk-d">' + MON[S.m] + ' dates</p>';
       key = key.filter(function (e) { var k = e.d + e.n; if (seen[k]) return false; seen[k] = 1; return true; });
-      if (!key.length) h2 += '<p class="empty">No gold or gifting dates this month. Pick a day to see what else is on.</p>';
+      if (!key.length) h2 += '<p class="empty">Nothing on the selected layers this month.</p>';
       else h2 += '<ul class="hl">' + key.map(function (e) {
-        return '<li><button type="button" data-d="' + e.d + '" class="t-' + e.t + (e.p === 1 ? ' fpk' : '') + '"><span class="fdd">' + esc(dshort(e.d)) + '</span><span class="nm"><i class="sh"></i>' + esc(short(e.n)) + '</span></button></li>';
+        return '<li><button type="button" data-d="' + e.d + '" class="t-' + e.t + (e.p === 1 ? ' fpk' : '') + (LITE[e.t] ? ' lite' : '') + '"><span class="fdd">' + esc(dshort(e.d)) + '</span><span class="nm"><i class="sh"></i>' + esc(short(e.n)) + '</span></button></li>';
       }).join('') + '</ul>';
-      h2 += '<p class="hint">Click any day on the calendar for details, regional dates and a campaign idea.</p>';
+      h2 += '<p class="hint">Click any date for details, regional dates and a campaign idea.</p>';
       P.innerHTML = h2;
     }
   }
