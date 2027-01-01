@@ -49,3 +49,21 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+(function(){
+var g=document.querySelector('.bgrid');if(!g)return;
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),narrow=window.matchMedia('(max-width:1100px)');
+var dir=1,last=0,pause=0,pos=0,raf=0,held=false,idle=0;
+function step(t){raf=requestAnimationFrame(step);var dt=Math.min(t-(last||t),50);last=t;
+ if(!narrow.matches||rm.matches||held||t<pause)return;
+ var max=g.scrollWidth-g.clientWidth;if(max<=0)return;
+ if(Math.abs(g.scrollLeft-pos)>2)pos=g.scrollLeft;
+ pos+=dir*dt*0.03;
+ if(pos>=max){pos=max;dir=-1;pause=t+1500}else if(pos<=0){pos=0;dir=1;pause=t+1500}
+ g.scrollLeft=pos}
+function hold(){held=true;clearTimeout(idle)}
+function rel(){clearTimeout(idle);idle=setTimeout(function(){held=false;pos=g.scrollLeft},3500)}
+['touchstart','pointerdown','wheel','mouseenter','focusin'].forEach(function(e){g.addEventListener(e,hold,{passive:true})});
+['touchend','touchcancel','pointerup','mouseleave','focusout'].forEach(function(e){g.addEventListener(e,rel,{passive:true})});
+g.addEventListener('scroll',function(){if(!held)return;pos=g.scrollLeft},{passive:true});
+raf=requestAnimationFrame(step);
+})();
