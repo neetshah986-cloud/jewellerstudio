@@ -1,0 +1,46 @@
+/* IIJS exhibitor lead page */
+.xl-two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.xl-two>*{min-width:0}
+.xl-next{background:#fff;border:1px solid var(--mist);border-radius:var(--r);padding:24px 26px;box-shadow:0 24px 60px -34px rgba(44,8,22,.4)}
+.xl-nt{margin:0 0 6px;font:700 .72rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gd)}
+.xl-next ul{list-style:none;margin:0;padding:0}
+.xl-next li{padding:14px 0;border-top:1px solid var(--mist)}
+.xl-next li:first-child{border-top:0}
+.xl-next b{display:block;font:500 1.25rem/1.25 var(--serif);color:var(--garnet)}
+.xl-next span{display:block;margin-top:4px;color:var(--muted);font-size:.95rem}
+.xl-ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:22px}
+.xl-ctl label{font:600 .9rem var(--sans);color:var(--ink)}
+.xl-sum{margin:16px 0 0;font:500 1.25rem/1.35 var(--serif);color:var(--garnet)}
+.xl-tl{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px;max-width:880px}
+.xl-tl li{display:grid;grid-template-columns:150px 1fr;gap:18px;background:#fff;border:1px solid var(--mist);border-radius:16px;padding:14px 18px;align-items:start}
+.xl-tl li.past{opacity:.55}
+.xl-tl li.show{background:var(--garnet);border-color:var(--garnet);color:#fff}
+.xl-tl li.show .xl-d,.xl-tl li.show .xl-w,.xl-tl li.show span{color:#F4DFA0}
+.xl-d{font:500 1.15rem/1.2 var(--serif);color:var(--garnet)}
+.xl-w{display:block;margin-top:2px;font:700 .7rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--gd)}
+.xl-tl b{display:block}
+.xl-tl span.xl-t{display:block;margin-top:2px;color:var(--muted);font-size:.93rem}
+.xl-tl li.show span.xl-t{color:rgba(255,255,255,.85)}
+.xl-form,.xl-ctl select,.xl-ctl input{font-family:var(--sans)}
+.xl-form{background:#fff;border:1px solid var(--mist);border-radius:var(--r);padding:26px;box-shadow:0 24px 60px -34px rgba(44,8,22,.4)}
+.xl-form label{display:block;margin:0 0 6px;font:600 .88rem var(--sans);color:var(--ink)}
+.xl-form input:not([type=checkbox]),.xl-form select,.xl-ctl select,.xl-ctl input{width:100%;min-height:48px;padding:10px 14px;border:1px solid #CFC7C2;border-radius:12px;background:#fff;color:var(--ink);font-size:1rem}
+.xl-ctl select,.xl-ctl input{width:auto;min-width:240px}
+.xl-form input:focus,.xl-form select:focus,.xl-ctl select:focus,.xl-ctl input:focus{outline:3px solid rgba(180,138,60,.45);outline-offset:1px;border-color:var(--gold)}
+.xl-form input.bad{border-color:#B3261E}
+.xl-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.xl-row>*{min-width:0}
+.xl-fs{border:0;padding:0;margin:4px 0 18px}
+.xl-fs legend{font:600 .88rem var(--sans);margin-bottom:8px;padding:0}
+.xl-cks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.xl-form .xl-ck{display:flex;align-items:center;gap:10px;margin:0;padding:10px 12px;border:1px solid var(--mist);border-radius:12px;font:500 .92rem var(--sans);cursor:pointer;min-height:48px}
+.xl-ck input{width:20px;height:20px;flex:0 0 20px;accent-color:var(--garnet)}
+.xl-ck:has(input:checked){background:rgba(142,42,71,.08);border-color:var(--garnet)}
+.xl-msg{margin:12px 0 0;font-size:.92rem;color:var(--muted)}
+.xl-msg a{color:var(--garnet);text-decoration:underline}
+.xl-tk{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.xl-tk li{position:relative;padding-left:30px;color:var(--ink)}
+.xl-tk li::before{content:"";position:absolute;left:4px;top:.5em;width:12px;height:7px;border:solid var(--gold);border-width:0 0 2px 2px;transform:rotate(-45deg)}
+.week.k-facts li b{flex:0 0 32px}
+@media(max-width:900px){.xl-two{grid-template-columns:1fr;gap:28px}}
+@media(max-width:640px){.xl-tl li{grid-template-columns:1fr;gap:4px}.xl-row,.xl-cks{grid-template-columns:1fr}.xl-form{padding:20px 16px}.xl-ctl select,.xl-ctl input{width:100%;min-width:0}}
