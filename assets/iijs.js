@@ -57,7 +57,7 @@ function step(t){raf=requestAnimationFrame(step);var dt=Math.min(t-(last||t),50)
  if(!narrow.matches||rm.matches||t<pause)return;
  var max=g.scrollWidth-g.clientWidth;if(max<=0)return;
  if(Math.abs(g.scrollLeft-pos)>2)pos=g.scrollLeft;
- pos+=dir*dt*0.03;
+ pos+=dir*dt*0.07;
  if(pos>=max){pos=max;dir=-1;pause=t+1500}else if(pos<=0){pos=0;dir=1;pause=t+1500}
  g.scrollLeft=pos}
 function hold(){held=true;clearTimeout(idle)}
